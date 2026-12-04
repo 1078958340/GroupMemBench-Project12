@@ -1,0 +1,46 @@
+{
+  "group": {
+    "questions": 7,
+    "slots": 70,
+    "methods": {
+      "bm25": {
+        "matching_slots": 34,
+        "questions_with_a_match": 5
+      },
+      "dense": {
+        "matching_slots": 49,
+        "questions_with_a_match": 6
+      },
+      "hybrid_scope_budget_topic": {
+        "matching_slots": 41,
+        "questions_with_a_match": 7
+      }
+    }
+  },
+  "speaker": {
+    "questions": 27,
+    "slots": 270,
+    "methods": {
+      "bm25": {
+        "matching_slots": 103,
+        "questions_with_a_match": 27
+      },
+      "dense": {
+        "matching_slots": 88,
+        "questions_with_a_match": 26
+      },
+      "hybrid_scope_budget_topic": {
+        "matching_slots": 125,
+        "questions_with_a_match": 27
+      }
+    }
+  },
+  "prior_speaker_group_errors": {
+    "questions": 17,
+    "methods": {
+      "bm25": 1,
+      "dense": 1,
+      "hybrid_scope_budget_topic": 3
+    }
+  }
+}

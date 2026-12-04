@@ -1,0 +1,71 @@
+{
+  "split": "dev",
+  "retained_run": "part3_hybrid_pilot_20261201_v1",
+  "additional_sample_seed_prefix": "nlp12-pilot36-20261201",
+  "selected_question_ids": {
+    "Finance": {
+      "abstention": [
+        "abstention_39",
+        "abstention_3",
+        "abstention_34"
+      ],
+      "knowledge_update": [
+        "knowledge_update_19",
+        "knowledge_update_32",
+        "knowledge_update_28"
+      ],
+      "multi_hop": [
+        "multi_hop_26",
+        "multi_hop_9",
+        "multi_hop_4"
+      ],
+      "temporal": [
+        "temporal_38",
+        "temporal_17",
+        "temporal_20"
+      ],
+      "term_ambiguity": [
+        "term_ambiguity_34",
+        "term_ambiguity_9",
+        "term_ambiguity_13"
+      ],
+      "user_implicit": [
+        "user_implicit_10",
+        "user_implicit_15",
+        "user_implicit_9"
+      ]
+    },
+    "Technology": {
+      "abstention": [
+        "abstention_4",
+        "abstention_42",
+        "abstention_27"
+      ],
+      "knowledge_update": [
+        "knowledge_update_34",
+        "knowledge_update_18",
+        "knowledge_update_24"
+      ],
+      "multi_hop": [
+        "multi_hop_23",
+        "multi_hop_25",
+        "multi_hop_39"
+      ],
+      "temporal": [
+        "temporal_27",
+        "temporal_13",
+        "temporal_34"
+      ],
+      "term_ambiguity": [
+        "term_ambiguity_4",
+        "term_ambiguity_34",
+        "term_ambiguity_6"
+      ],
+      "user_implicit": [
+        "user_implicit_2",
+        "user_implicit_8",
+        "user_implicit_22"
+      ]
+    }
+  }
+}

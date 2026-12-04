@@ -1,0 +1,149 @@
+{
+  "split": "dev",
+  "stratified_sample": "pilot36.json",
+  "diagnostic_source": "Part2_Final_Reviewed_Answers.csv",
+  "selected_question_ids": {
+    "Finance": {
+      "abstention": [
+        "abstention_39",
+        "abstention_3",
+        "abstention_34"
+      ],
+      "knowledge_update": [
+        "knowledge_update_14",
+        "knowledge_update_19",
+        "knowledge_update_24",
+        "knowledge_update_3",
+        "knowledge_update_32",
+        "knowledge_update_28"
+      ],
+      "multi_hop": [
+        "multi_hop_33",
+        "multi_hop_26",
+        "multi_hop_9",
+        "multi_hop_4"
+      ],
+      "temporal": [
+        "temporal_38",
+        "temporal_17",
+        "temporal_20",
+        "temporal_22",
+        "temporal_37"
+      ],
+      "term_ambiguity": [
+        "term_ambiguity_34",
+        "term_ambiguity_9",
+        "term_ambiguity_13"
+      ],
+      "user_implicit": [
+        "user_implicit_10",
+        "user_implicit_15",
+        "user_implicit_9"
+      ]
+    },
+    "Technology": {
+      "abstention": [
+        "abstention_4",
+        "abstention_42",
+        "abstention_27"
+      ],
+      "knowledge_update": [
+        "knowledge_update_34",
+        "knowledge_update_18",
+        "knowledge_update_15",
+        "knowledge_update_24"
+      ],
+      "multi_hop": [
+        "multi_hop_23",
+        "multi_hop_25",
+        "multi_hop_5",
+        "multi_hop_39"
+      ],
+      "temporal": [
+        "temporal_37",
+        "temporal_27",
+        "temporal_13",
+        "temporal_34"
+      ],
+      "term_ambiguity": [
+        "term_ambiguity_19",
+        "term_ambiguity_4",
+        "term_ambiguity_34",
+        "term_ambiguity_18",
+        "term_ambiguity_39",
+        "term_ambiguity_6"
+      ],
+      "user_implicit": [
+        "user_implicit_2",
+        "user_implicit_8",
+        "user_implicit_22"
+      ]
+    }
+  },
+  "diagnostic_cases": {
+    "Finance": [
+      {
+        "question_id": "knowledge_update_14",
+        "part2_failure": "T",
+        "part2_method": "dense"
+      },
+      {
+        "question_id": "temporal_37",
+        "part2_failure": "N",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "knowledge_update_24",
+        "part2_failure": "X",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "temporal_22",
+        "part2_failure": "T",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "knowledge_update_3",
+        "part2_failure": "M",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "multi_hop_33",
+        "part2_failure": "W",
+        "part2_method": "dense"
+      }
+    ],
+    "Technology": [
+      {
+        "question_id": "term_ambiguity_19",
+        "part2_failure": "W",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "multi_hop_5",
+        "part2_failure": "N",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "term_ambiguity_18",
+        "part2_failure": "X",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "temporal_37",
+        "part2_failure": "T",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "knowledge_update_15",
+        "part2_failure": "M",
+        "part2_method": "bm25"
+      },
+      {
+        "question_id": "term_ambiguity_39",
+        "part2_failure": "W",
+        "part2_method": "bm25"
+      }
+    ]
+  }
+}

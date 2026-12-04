@@ -1,0 +1,20 @@
+{
+  "split": "analysis",
+  "selection": "Ten answerable cases from the Part 2 review and the Part 3 handoff. Support was rechecked against the raw corpus before comparing the new analysis results.",
+  "cases": {
+    "Finance": {
+      "knowledge_update_23": ["Msg_4174"],
+      "temporal_21": ["Msg_8383"],
+      "term_ambiguity_30": ["Msg_29431", "Msg_27578", "Msg_29055"],
+      "user_implicit_14": ["Msg_13505"]
+    },
+    "Technology": {
+      "multi_hop_9": ["Msg_3358", "Msg_3378"],
+      "term_ambiguity_16": ["Msg_11347", "Msg_27441"],
+      "term_ambiguity_25": ["Msg_2710"],
+      "user_implicit_17": ["Msg_1158"],
+      "user_implicit_24": ["Msg_5948"],
+      "user_implicit_27": ["Msg_224"]
+    }
+  }
+}

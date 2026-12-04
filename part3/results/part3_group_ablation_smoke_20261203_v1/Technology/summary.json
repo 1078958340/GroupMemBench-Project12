@@ -1,0 +1,46 @@
+{
+  "split": "dev",
+  "domain": "Technology",
+  "local_judge": false,
+  "cells": [
+    {
+      "method": "hybrid_group_content",
+      "qtype": "term_ambiguity",
+      "total": 2
+    },
+    {
+      "method": "hybrid_group_content",
+      "qtype": "user_implicit",
+      "total": 1
+    },
+    {
+      "method": "hybrid_group_bonus",
+      "qtype": "term_ambiguity",
+      "total": 2
+    },
+    {
+      "method": "hybrid_group_bonus",
+      "qtype": "user_implicit",
+      "total": 1
+    }
+  ],
+  "overall": {
+    "hybrid_group_content": {
+      "total": 3,
+      "mean_retrieval_seconds": 0.36067829933320655,
+      "mean_query_embedding_seconds": 0.11438493866686865
+    },
+    "hybrid_group_bonus": {
+      "total": 3,
+      "mean_retrieval_seconds": 0.00022234499980792558,
+      "mean_query_embedding_seconds": 0.11438493866686865
+    }
+  },
+  "e5_cache_id": "f7ce9eeaa977feba2dc6",
+  "reply_graph": {
+    "reply_edges": 23401
+  },
+  "setup_seconds": 6.447935002000122,
+  "wall_seconds": 7.878096048999396,
+  "peak_cuda_allocated_bytes": 449450496
+}

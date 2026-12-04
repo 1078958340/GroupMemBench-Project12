@@ -1,0 +1,10 @@
+* text=auto eol=lf
+/data/** -text
+/questions/** -text
+/splits/** -text
+/part1/results/** -text
+/nlp12_local/** -text
+/part2/*.csv -text
+/part3/results/** -text
+/part3/frozen/** -text
+*.pdf binary

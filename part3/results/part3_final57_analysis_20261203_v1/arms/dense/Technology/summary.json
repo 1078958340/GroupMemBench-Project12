@@ -1,0 +1,82 @@
+{
+  "split": "analysis",
+  "domain": "Technology",
+  "local_judge": true,
+  "cells": [
+    {
+      "method": "dense",
+      "qtype": "abstention",
+      "total": 17,
+      "correct": 8,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "knowledge_update",
+      "total": 21,
+      "correct": 7,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "multi_hop",
+      "total": 25,
+      "correct": 7,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "temporal",
+      "total": 22,
+      "correct": 2,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "term_ambiguity",
+      "total": 26,
+      "correct": 3,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "user_implicit",
+      "total": 17,
+      "correct": 5,
+      "unclear": 0
+    }
+  ],
+  "overall": {
+    "dense": {
+      "total": 128,
+      "correct": 32,
+      "unclear": 0,
+      "mean_retrieval_seconds": 0.007514489156079662,
+      "mean_query_embedding_seconds": 0.013842938234290614,
+      "accuracy": 0.25,
+      "answer": {
+        "input_tokens": 237779,
+        "generated_tokens": 24944,
+        "total_seconds": 457.5174496020045,
+        "length_stops": 3,
+        "exact_prompt_reuses": 0,
+        "calls_with_token_counts": 128
+      },
+      "judge": {
+        "input_tokens": 22950,
+        "generated_tokens": 13583,
+        "total_seconds": 91.58082558700698,
+        "length_stops": 0,
+        "exact_prompt_reuses": 0,
+        "calls_with_token_counts": 128
+      }
+    }
+  },
+  "e5_cache_id": "f7ce9eeaa977feba2dc6",
+  "reply_graph": {
+    "reply_edges": 23401
+  },
+  "setup_seconds": 9.522257360000367,
+  "wall_seconds": 561.4363562219987,
+  "peak_cuda_allocated_bytes": 25614272512
+}

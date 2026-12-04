@@ -1,0 +1,67 @@
+{
+  "split": "test",
+  "question_count": 43,
+  "domains": [
+    "Finance",
+    "Technology"
+  ],
+  "methods": [
+    "hybrid_scope_query"
+  ],
+  "qa_batch_size": 16,
+  "top_k": 10,
+  "seed": 42,
+  "archived_qa_replay": false,
+  "split_files": {
+    "test/Finance/abstention.jsonl": {
+      "count": 3,
+      "sha256": "ce569403c7a3ecc36d741d831e661e67f8076441eac78754b5d48a1158d2ac6b"
+    },
+    "test/Finance/knowledge_update.jsonl": {
+      "count": 3,
+      "sha256": "a206c8df2f0fa015b0a1af5cf5ed8d356594216f41a9de0dd67fcca44c6c2768"
+    },
+    "test/Finance/multi_hop.jsonl": {
+      "count": 5,
+      "sha256": "64f316f1481dae57e593ac6f7574ebc8f78b443da10074313c48da617034c8f8"
+    },
+    "test/Finance/temporal.jsonl": {
+      "count": 4,
+      "sha256": "0da7109cc87d5f37e8f52cbd952bbba314d7bf177926e11f5fecf8fe8655e728"
+    },
+    "test/Finance/term_ambiguity.jsonl": {
+      "count": 4,
+      "sha256": "ec67526838f61777d65d362c2697cbe8f29d8b754a5708e045fca464ada3fef7"
+    },
+    "test/Finance/user_implicit.jsonl": {
+      "count": 2,
+      "sha256": "a7a1c72fe5f883ef1983f87858d4ed1e6790e8345f6d2d4f99e19291d5dfd7c8"
+    },
+    "test/Technology/abstention.jsonl": {
+      "count": 3,
+      "sha256": "c02d97cd60de59f905442d5e0601440a22fcdf27b480b49ab154911475460d66"
+    },
+    "test/Technology/knowledge_update.jsonl": {
+      "count": 4,
+      "sha256": "afd16e2eab16e9cbec382b872f53613e0c7b09ba45ec855b8b6056ae04d3a21c"
+    },
+    "test/Technology/multi_hop.jsonl": {
+      "count": 4,
+      "sha256": "0c47e7386d2e1bb8442c7ea1f99afdcc37966453bd868e03c8a372a7c7076cd0"
+    },
+    "test/Technology/temporal.jsonl": {
+      "count": 4,
+      "sha256": "0911b2d38c813d449d7e56fad51054cc601e6d6e612f9e6df90d6ffac1e170a9"
+    },
+    "test/Technology/term_ambiguity.jsonl": {
+      "count": 4,
+      "sha256": "e1152b5c286688e9a636c1090763cd599c662ad0bd1169a4a7f8b5fbbe946d3a"
+    },
+    "test/Technology/user_implicit.jsonl": {
+      "count": 3,
+      "sha256": "c7f92b3f20f49fd6504a29dfa39b7188b2dc406ee53b213265571a4a3b10b5fb"
+    }
+  },
+  "frozen_sources_sha256": "076731ac2fcc0916f414c4d8008a47d44821cefbdc8f2b8a7319674023055664",
+  "comparison": "post-hoc archived 52/128 scope-query policy"
+}

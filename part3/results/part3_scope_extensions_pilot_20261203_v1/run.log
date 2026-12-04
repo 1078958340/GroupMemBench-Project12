@@ -1,0 +1,239 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:21<01:26, 21.69s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:41<01:02, 20.85s/it]Loading checkpoint shards:  60%|██████    | 3/5 [01:02<00:41, 20.79s/it]Loading checkpoint shards:  80%|████████  | 4/5 [01:18<00:18, 18.80s/it]Loading checkpoint shards: 100%|██████████| 5/5 [01:24<00:00, 14.39s/it]Loading checkpoint shards: 100%|██████████| 5/5 [01:24<00:00, 17.00s/it]
+Replayed 99 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Finance
+Finance/dev/hybrid_scope_query: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/hybrid_scope_topic: 24 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/hybrid_scope_budget: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/hybrid_scope_consensus: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+{
+  "hybrid_scope_query": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.24683957479169294,
+    "mean_query_embedding_seconds": 0.04971781804164266,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45378,
+      "generated_tokens": 3760,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3843,
+      "generated_tokens": 2317,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_topic": {
+    "total": 24,
+    "correct": 11,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.05816425516669218,
+    "mean_query_embedding_seconds": 0.04971781804164266,
+    "accuracy": 0.4583333333333333,
+    "answer": {
+      "input_tokens": 45122,
+      "generated_tokens": 3821,
+      "total_seconds": 7.399720718000026,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3862,
+      "generated_tokens": 2407,
+      "total_seconds": 6.020212743000229,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_budget": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0002684429166303441,
+    "mean_query_embedding_seconds": 0.04971781804164266,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45416,
+      "generated_tokens": 3746,
+      "total_seconds": 5.421448239000256,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3843,
+      "generated_tokens": 2317,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_consensus": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00027425545833163295,
+    "mean_query_embedding_seconds": 0.04971781804164266,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45347,
+      "generated_tokens": 3640,
+      "total_seconds": 31.688956363000216,
+      "length_stops": 0,
+      "exact_prompt_reuses": 17,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3940,
+      "generated_tokens": 2315,
+      "total_seconds": 13.916299543999685,
+      "length_stops": 0,
+      "exact_prompt_reuses": 19,
+      "calls_with_token_counts": 24
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_extensions_pilot_20261203_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:05,  1.38s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.37s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.37s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.27s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.04it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.13s/it]
+Replayed 114 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Technology
+Technology/dev/hybrid_scope_query: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/hybrid_scope_topic: 24 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/hybrid_scope_budget: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/hybrid_scope_consensus: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+{
+  "hybrid_scope_query": {
+    "total": 24,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.30479048408326054,
+    "mean_query_embedding_seconds": 0.023144020374976055,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 44256,
+      "generated_tokens": 3700,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3807,
+      "generated_tokens": 2288,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_topic": {
+    "total": 24,
+    "correct": 10,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.08791425062499532,
+    "mean_query_embedding_seconds": 0.023144020374976055,
+    "accuracy": 0.4166666666666667,
+    "answer": {
+      "input_tokens": 44076,
+      "generated_tokens": 4127,
+      "total_seconds": 36.17556240299973,
+      "length_stops": 0,
+      "exact_prompt_reuses": 18,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3753,
+      "generated_tokens": 2236,
+      "total_seconds": 17.305475149999893,
+      "length_stops": 0,
+      "exact_prompt_reuses": 18,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_budget": {
+    "total": 24,
+    "correct": 9,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0004170936249844696,
+    "mean_query_embedding_seconds": 0.023144020374976055,
+    "accuracy": 0.375,
+    "answer": {
+      "input_tokens": 44283,
+      "generated_tokens": 3610,
+      "total_seconds": 8.549929204999899,
+      "length_stops": 0,
+      "exact_prompt_reuses": 22,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3895,
+      "generated_tokens": 2295,
+      "total_seconds": 14.087111446000108,
+      "length_stops": 0,
+      "exact_prompt_reuses": 22,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_consensus": {
+    "total": 24,
+    "correct": 7,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00042837058331694305,
+    "mean_query_embedding_seconds": 0.023144020374976055,
+    "accuracy": 0.2916666666666667,
+    "answer": {
+      "input_tokens": 44165,
+      "generated_tokens": 3921,
+      "total_seconds": 29.225293688999955,
+      "length_stops": 0,
+      "exact_prompt_reuses": 20,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3731,
+      "generated_tokens": 2346,
+      "total_seconds": 9.425041333999616,
+      "length_stops": 0,
+      "exact_prompt_reuses": 20,
+      "calls_with_token_counts": 24
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_extensions_pilot_20261203_v1/Technology
+| Question type | hybrid_scope_query | hybrid_scope_topic | hybrid_scope_budget | hybrid_scope_consensus |
+| --- | ---: | ---: | ---: | ---: |
+| abstention | 5/6 (83.33%) | 5/6 (83.33%) | 5/6 (83.33%) | 5/6 (83.33%) |
+| knowledge_update | 3/10 (30.00%) | 3/10 (30.00%) | 3/10 (30.00%) | 3/10 (30.00%) |
+| multi_hop | 4/8 (50.00%) | 3/8 (37.50%) | 4/8 (50.00%) | 4/8 (50.00%) |
+| temporal | 4/9 (44.44%) | 4/9 (44.44%) | 4/9 (44.44%) | 3/9 (33.33%) |
+| term_ambiguity | 2/9 (22.22%) | 2/9 (22.22%) | 2/9 (22.22%) | 2/9 (22.22%) |
+| user_implicit | 3/6 (50.00%) | 4/6 (66.67%) | 4/6 (66.67%) | 3/6 (50.00%) |
+| overall | 21/48 (43.75%) | 21/48 (43.75%) | 22/48 (45.83%) | 20/48 (41.67%) |

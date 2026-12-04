@@ -1,0 +1,40 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.22s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.22s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.22s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:04<00:01,  1.14s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.16it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.01s/it]
+Finance/test/hybrid_scope_query: 21 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/21 answered and judged
+  21/21 answered and judged
+{
+  "hybrid_scope_query": {
+    "total": 21,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.2699890331428789,
+    "mean_query_embedding_seconds": 0.05250263180949419,
+    "accuracy": 0.38095238095238093,
+    "answer": {
+      "input_tokens": 38041,
+      "generated_tokens": 3269,
+      "total_seconds": 67.46340573099997,
+      "length_stops": 0,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 21
+    },
+    "judge": {
+      "input_tokens": 3374,
+      "generated_tokens": 2223,
+      "total_seconds": 23.91032340499987,
+      "length_stops": 0,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 21
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_posthoc_scope52_test_20261204_v1/.work-vth5118m/results/nlp12/hybrid_scope_query/Finance

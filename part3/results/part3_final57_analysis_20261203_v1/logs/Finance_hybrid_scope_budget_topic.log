@@ -1,0 +1,39 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.02s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.12it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.20it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.34it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.79it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.46it/s]
+Finance/analysis/hybrid_scope_budget_topic: 128 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/128 answered and judged
+  32/128 answered and judged
+  48/128 answered and judged
+  64/128 answered and judged
+  80/128 answered and judged
+  96/128 answered and judged
+  112/128 answered and judged
+  128/128 answered and judged
+{
+  "hybrid_scope_budget_topic": {
+    "total": 128,
+    "correct": 41,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.38380925194516635,
+    "mean_query_embedding_seconds": 0.012947224523514933,
+    "accuracy": 0.3203125,
+    "answer": {
+      "input_tokens": 239868,
+      "generated_tokens": 18793,
+      "total_seconds": 390.1063111839976,
+      "length_stops": 2,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 128
+    },
+    "judge": {
+      "input_tokens": 21115,
+      "generated_tokens": 12847,
+      "total_seconds": 82.86874511899805,
+      "length_stops": 0,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 128
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_final57_analysis_20261203_v1/.work.q5atC9L2/results/nlp12/hybrid_scope_budget_topic/Finance

@@ -1,0 +1,172 @@
+{
+  "config": {
+    "version": 1,
+    "seed": 42,
+    "unit": "question",
+    "ratios": {
+      "dev": 0.3,
+      "test": 0.1,
+      "analysis": 0.6
+    },
+    "sources": {
+      "Finance/abstention": "e8af614e52f6962c87961182a695f7e56899df316f07f2678649d2a21954c268",
+      "Finance/knowledge_update": "af991804babdeecc0827ec64037355b425699331406a6daf8019ebe27b9f0561",
+      "Finance/multi_hop": "12f689fae2e33f829715c4281208e585b6d06752f1a5e7cb6dd1025c036c0a09",
+      "Finance/temporal": "1d6384a444b9402d432b926c089ba10a623b28cbc94414c4e43090b2bd0e3866",
+      "Finance/term_ambiguity": "e8993f6495e8d32e775c748af477e67054b3bebf442bbba3f73865b18451e688",
+      "Finance/user_implicit": "1720cd5ea652fd83a8b51e2b2ea53a603ceb6652812288f02fc1fecfd3b3d42f",
+      "Technology/abstention": "d3703d6c42d0a9803d3725b2f337c3bfd10ff51952d35abd0c40da713abb6fad",
+      "Technology/knowledge_update": "759ea371f5136761ea1c6518015029e77c70520be646af1c2b2caa5608d3105e",
+      "Technology/multi_hop": "8b0491e08be326a5496c9c9930cf6e310bf01a97b1b0435f6258f20970a1b121",
+      "Technology/temporal": "d957a53dbae86f8b8eefd397b0fa69352da9885b50c51bd68e23d6622dbd55b5",
+      "Technology/term_ambiguity": "ca79a800fb9bc32c95cb1b2fa135495cfd6048815b38f90e58d46c9b75a559a9",
+      "Technology/user_implicit": "62f274b99a5c7203a6a54bfee824c4c97bb3458b8f201f9888ddca233d8d33d7"
+    }
+  },
+  "files": {
+    "test/Finance/abstention.jsonl": {
+      "count": 3,
+      "sha256": "ce569403c7a3ecc36d741d831e661e67f8076441eac78754b5d48a1158d2ac6b"
+    },
+    "dev/Finance/abstention.jsonl": {
+      "count": 9,
+      "sha256": "20dc12e08b68c5a13467b43725a63910e7d83a224e5126c666524cd481a848d9"
+    },
+    "analysis/Finance/abstention.jsonl": {
+      "count": 17,
+      "sha256": "db906e38bd98ff34ee3e52de4e57a1ebd89788f3fec4a7bdef84518ff04fdf02"
+    },
+    "test/Finance/knowledge_update.jsonl": {
+      "count": 3,
+      "sha256": "a206c8df2f0fa015b0a1af5cf5ed8d356594216f41a9de0dd67fcca44c6c2768"
+    },
+    "dev/Finance/knowledge_update.jsonl": {
+      "count": 10,
+      "sha256": "fedfdfa5edd768ea48c7e4ea0a2345c76e652cb9396218f6a65ecbdd76980c9b"
+    },
+    "analysis/Finance/knowledge_update.jsonl": {
+      "count": 19,
+      "sha256": "22217d1c06bb36f8acc32cacfb43801f8d2cecfc383fa4385421b48d769524c5"
+    },
+    "test/Finance/multi_hop.jsonl": {
+      "count": 5,
+      "sha256": "64f316f1481dae57e593ac6f7574ebc8f78b443da10074313c48da617034c8f8"
+    },
+    "dev/Finance/multi_hop.jsonl": {
+      "count": 14,
+      "sha256": "827c11cc8b6dc7f31e18f25bec461b206ed70e5a504e547ebad6e8eb4bf01e11"
+    },
+    "analysis/Finance/multi_hop.jsonl": {
+      "count": 29,
+      "sha256": "102527082de0679dc40ef48ca6926bc890b7ff96e6b7efc359617e8869569adc"
+    },
+    "test/Finance/temporal.jsonl": {
+      "count": 4,
+      "sha256": "0da7109cc87d5f37e8f52cbd952bbba314d7bf177926e11f5fecf8fe8655e728"
+    },
+    "dev/Finance/temporal.jsonl": {
+      "count": 14,
+      "sha256": "65758f643466f8a666c50fc928b25aab8004fc74a815998b669ee7e63e75a252"
+    },
+    "analysis/Finance/temporal.jsonl": {
+      "count": 27,
+      "sha256": "7ea82e862736bcc3e58d2890c56eee351edc8e3a613832e7446b67816051d86d"
+    },
+    "test/Finance/term_ambiguity.jsonl": {
+      "count": 4,
+      "sha256": "ec67526838f61777d65d362c2697cbe8f29d8b754a5708e045fca464ada3fef7"
+    },
+    "dev/Finance/term_ambiguity.jsonl": {
+      "count": 14,
+      "sha256": "f76770e4237d017b8416b2ebd98332526bd6ae56ba29cacd9cb00aefea2eea1f"
+    },
+    "analysis/Finance/term_ambiguity.jsonl": {
+      "count": 27,
+      "sha256": "f155cb7f1db3c9e17edaef47d5e212023af934d645c678fd07cf6360f10c3b9b"
+    },
+    "test/Finance/user_implicit.jsonl": {
+      "count": 2,
+      "sha256": "a7a1c72fe5f883ef1983f87858d4ed1e6790e8345f6d2d4f99e19291d5dfd7c8"
+    },
+    "dev/Finance/user_implicit.jsonl": {
+      "count": 4,
+      "sha256": "740869b63e2a07f5fb8e305d81063b71902400654cf4def74cda7a34c3a984ed"
+    },
+    "analysis/Finance/user_implicit.jsonl": {
+      "count": 9,
+      "sha256": "53b29beba708e1203fc9ed31e1241bb6b94ea47457b272d20ec7884c6f12383b"
+    },
+    "test/Technology/abstention.jsonl": {
+      "count": 3,
+      "sha256": "c02d97cd60de59f905442d5e0601440a22fcdf27b480b49ab154911475460d66"
+    },
+    "dev/Technology/abstention.jsonl": {
+      "count": 8,
+      "sha256": "06530018121888f299f51a35126692e5de8701c7c4e0f35a797f6abeb085b69c"
+    },
+    "analysis/Technology/abstention.jsonl": {
+      "count": 17,
+      "sha256": "3fe1825b9ea1c6378fc60cffd0ca728a276153590d7fd5ee3eb9bacc0a3c6197"
+    },
+    "test/Technology/knowledge_update.jsonl": {
+      "count": 4,
+      "sha256": "afd16e2eab16e9cbec382b872f53613e0c7b09ba45ec855b8b6056ae04d3a21c"
+    },
+    "dev/Technology/knowledge_update.jsonl": {
+      "count": 11,
+      "sha256": "8f547292caa7a5192086edcec3d47b2cd385f6e2b0479439630bf0096bb9fb12"
+    },
+    "analysis/Technology/knowledge_update.jsonl": {
+      "count": 21,
+      "sha256": "4d78074ebcaa9440abfdde9dc16e31d66c5a0e00ad710fb064d13319d3d3c51a"
+    },
+    "test/Technology/multi_hop.jsonl": {
+      "count": 4,
+      "sha256": "0c47e7386d2e1bb8442c7ea1f99afdcc37966453bd868e03c8a372a7c7076cd0"
+    },
+    "dev/Technology/multi_hop.jsonl": {
+      "count": 12,
+      "sha256": "396f44a6be37d4cb26fd1ccecf6e00303ad7edfe98a17e5d96b5c3a5497f7778"
+    },
+    "analysis/Technology/multi_hop.jsonl": {
+      "count": 25,
+      "sha256": "cd66a585190ba2d6ba990eef65cd9d8e84d5af2b27c7370a105404f1cd62d8c9"
+    },
+    "test/Technology/temporal.jsonl": {
+      "count": 4,
+      "sha256": "0911b2d38c813d449d7e56fad51054cc601e6d6e612f9e6df90d6ffac1e170a9"
+    },
+    "dev/Technology/temporal.jsonl": {
+      "count": 11,
+      "sha256": "d262cd4a59b29bc03df697a9bc791c710e3e45367bd5e5f28ed4086a1e4940d7"
+    },
+    "analysis/Technology/temporal.jsonl": {
+      "count": 22,
+      "sha256": "a6c8a83ec34dd6806cc649e735d780c97a335baeedcaad1ff15fbf50bc32598d"
+    },
+    "test/Technology/term_ambiguity.jsonl": {
+      "count": 4,
+      "sha256": "e1152b5c286688e9a636c1090763cd599c662ad0bd1169a4a7f8b5fbbe946d3a"
+    },
+    "dev/Technology/term_ambiguity.jsonl": {
+      "count": 13,
+      "sha256": "6549784427e0d766b898a355e90b47f990f3a586a179962622aad140f3a428f1"
+    },
+    "analysis/Technology/term_ambiguity.jsonl": {
+      "count": 26,
+      "sha256": "001f2f47d1a11179dccaa76ddb665d22a6b6d04287df52e5c4bc471c3909743e"
+    },
+    "test/Technology/user_implicit.jsonl": {
+      "count": 3,
+      "sha256": "c7f92b3f20f49fd6504a29dfa39b7188b2dc406ee53b213265571a4a3b10b5fb"
+    },
+    "dev/Technology/user_implicit.jsonl": {
+      "count": 8,
+      "sha256": "93583adb1a5bf0b8e98be740dbf52aa53fb083715b8d9202ab8ddb88621d2bea"
+    },
+    "analysis/Technology/user_implicit.jsonl": {
+      "count": 17,
+      "sha256": "b0f7822316a9db51d7db77a58aefc2fe0c6f17b118259f04cc114f3eb37278d5"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Finance/dev/hybrid_evidence_relevance: 14 questions
+Finance/dev/hybrid_evidence_complement: 14 questions
+{
+  "hybrid_evidence_relevance": {
+    "total": 14,
+    "mean_retrieval_seconds": 0.4941502714287448,
+    "mean_query_embedding_seconds": 0.034826288356790816
+  },
+  "hybrid_evidence_complement": {
+    "total": 14,
+    "mean_retrieval_seconds": 0.01322943628552561,
+    "mean_query_embedding_seconds": 0.034826288356790816
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_event_swap_temporal_20261203_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Technology/dev/hybrid_evidence_relevance: 11 questions
+Technology/dev/hybrid_evidence_complement: 11 questions
+{
+  "hybrid_evidence_relevance": {
+    "total": 11,
+    "mean_retrieval_seconds": 0.4420465156361553,
+    "mean_query_embedding_seconds": 0.039646188545620215
+  },
+  "hybrid_evidence_complement": {
+    "total": 11,
+    "mean_retrieval_seconds": 0.010611797908661008,
+    "mean_query_embedding_seconds": 0.039646188545620215
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_event_swap_temporal_20261203_v1/Technology

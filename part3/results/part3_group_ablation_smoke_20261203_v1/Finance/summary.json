@@ -1,0 +1,56 @@
+{
+  "split": "dev",
+  "domain": "Finance",
+  "local_judge": false,
+  "cells": [
+    {
+      "method": "hybrid_group_content",
+      "qtype": "knowledge_update",
+      "total": 1
+    },
+    {
+      "method": "hybrid_group_content",
+      "qtype": "multi_hop",
+      "total": 1
+    },
+    {
+      "method": "hybrid_group_content",
+      "qtype": "temporal",
+      "total": 1
+    },
+    {
+      "method": "hybrid_group_bonus",
+      "qtype": "knowledge_update",
+      "total": 1
+    },
+    {
+      "method": "hybrid_group_bonus",
+      "qtype": "multi_hop",
+      "total": 1
+    },
+    {
+      "method": "hybrid_group_bonus",
+      "qtype": "temporal",
+      "total": 1
+    }
+  ],
+  "overall": {
+    "hybrid_group_content": {
+      "total": 3,
+      "mean_retrieval_seconds": 0.3960506586669605,
+      "mean_query_embedding_seconds": 0.085291921333616
+    },
+    "hybrid_group_bonus": {
+      "total": 3,
+      "mean_retrieval_seconds": 0.00016559800011843132,
+      "mean_query_embedding_seconds": 0.085291921333616
+    }
+  },
+  "e5_cache_id": "de1fc5fda60cecba8862",
+  "reply_graph": {
+    "reply_edges": 23236
+  },
+  "setup_seconds": 6.352470439000172,
+  "wall_seconds": 7.824969807000343,
+  "peak_cuda_allocated_bytes": 450092544
+}

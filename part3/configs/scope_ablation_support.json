@@ -1,0 +1,19 @@
+{
+  "split": "dev",
+  "criteria": "已在原始消息中核对，可直接支持参考答案的所问事实或多项答案中的一个必要要点。用于补充已有的时间题及 Part 2 支持标注。",
+  "cases": {
+    "Finance": {
+      "user_implicit_9": ["Msg_2380"],
+      "multi_hop_26": ["Msg_18023", "Msg_1232"],
+      "multi_hop_38": ["Msg_29758", "Msg_28087", "Msg_7053", "Msg_18765"]
+    },
+    "Technology": {
+      "term_ambiguity_11": ["Msg_5097"],
+      "user_implicit_22": ["Msg_19811"],
+      "user_implicit_23": ["Msg_1930"],
+      "knowledge_update_34": ["Msg_2006"],
+      "knowledge_update_20": ["Msg_3973"],
+      "knowledge_update_18": ["Msg_4930"]
+    }
+  }
+}

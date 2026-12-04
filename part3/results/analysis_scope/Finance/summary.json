@@ -1,0 +1,214 @@
+{
+  "split": "analysis",
+  "domain": "Finance",
+  "local_judge": true,
+  "cells": [
+    {
+      "method": "bm25",
+      "qtype": "abstention",
+      "total": 17,
+      "correct": 13,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "knowledge_update",
+      "total": 19,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "multi_hop",
+      "total": 29,
+      "correct": 12,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "temporal",
+      "total": 27,
+      "correct": 5,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "term_ambiguity",
+      "total": 27,
+      "correct": 1,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "user_implicit",
+      "total": 9,
+      "correct": 5,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "abstention",
+      "total": 17,
+      "correct": 10,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "knowledge_update",
+      "total": 19,
+      "correct": 2,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "multi_hop",
+      "total": 29,
+      "correct": 12,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "temporal",
+      "total": 27,
+      "correct": 5,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "term_ambiguity",
+      "total": 27,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "user_implicit",
+      "total": 9,
+      "correct": 5,
+      "unclear": 0
+    },
+    {
+      "method": "hybrid_scope_query",
+      "qtype": "abstention",
+      "total": 17,
+      "correct": 13,
+      "unclear": 0
+    },
+    {
+      "method": "hybrid_scope_query",
+      "qtype": "knowledge_update",
+      "total": 19,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "hybrid_scope_query",
+      "qtype": "multi_hop",
+      "total": 29,
+      "correct": 12,
+      "unclear": 0
+    },
+    {
+      "method": "hybrid_scope_query",
+      "qtype": "temporal",
+      "total": 27,
+      "correct": 5,
+      "unclear": 0
+    },
+    {
+      "method": "hybrid_scope_query",
+      "qtype": "term_ambiguity",
+      "total": 27,
+      "correct": 1,
+      "unclear": 0
+    },
+    {
+      "method": "hybrid_scope_query",
+      "qtype": "user_implicit",
+      "total": 9,
+      "correct": 5,
+      "unclear": 0
+    }
+  ],
+  "overall": {
+    "bm25": {
+      "total": 128,
+      "correct": 40,
+      "unclear": 0,
+      "mean_retrieval_seconds": 0.2870793165312193,
+      "mean_query_embedding_seconds": 0.0,
+      "accuracy": 0.3125,
+      "answer": {
+        "input_tokens": null,
+        "generated_tokens": null,
+        "total_seconds": 0.0,
+        "length_stops": null,
+        "exact_prompt_reuses": 128,
+        "calls_with_token_counts": 0
+      },
+      "judge": {
+        "input_tokens": null,
+        "generated_tokens": null,
+        "total_seconds": 0.0,
+        "length_stops": null,
+        "exact_prompt_reuses": 128,
+        "calls_with_token_counts": 0
+      }
+    },
+    "dense": {
+      "total": 128,
+      "correct": 38,
+      "unclear": 0,
+      "mean_retrieval_seconds": 0.007414190585862457,
+      "mean_query_embedding_seconds": 0.013729156398412101,
+      "accuracy": 0.296875,
+      "answer": {
+        "input_tokens": null,
+        "generated_tokens": null,
+        "total_seconds": 0.0,
+        "length_stops": null,
+        "exact_prompt_reuses": 128,
+        "calls_with_token_counts": 0
+      },
+      "judge": {
+        "input_tokens": null,
+        "generated_tokens": null,
+        "total_seconds": 0.0,
+        "length_stops": null,
+        "exact_prompt_reuses": 128,
+        "calls_with_token_counts": 0
+      }
+    },
+    "hybrid_scope_query": {
+      "total": 128,
+      "correct": 40,
+      "unclear": 0,
+      "mean_retrieval_seconds": 0.30524676246876936,
+      "mean_query_embedding_seconds": 0.013729156398412101,
+      "accuracy": 0.3125,
+      "answer": {
+        "input_tokens": null,
+        "generated_tokens": null,
+        "total_seconds": 124.92795979199764,
+        "length_stops": null,
+        "exact_prompt_reuses": 114,
+        "calls_with_token_counts": 14
+      },
+      "judge": {
+        "input_tokens": null,
+        "generated_tokens": null,
+        "total_seconds": 56.52445011199961,
+        "length_stops": null,
+        "exact_prompt_reuses": 119,
+        "calls_with_token_counts": 9
+      }
+    }
+  },
+  "e5_cache_id": "de1fc5fda60cecba8862",
+  "reply_graph": {
+    "reply_edges": 23236
+  },
+  "setup_seconds": 10.690666157001033,
+  "wall_seconds": 270.89324747499995,
+  "peak_cuda_allocated_bytes": 17377688064
+}

@@ -1,0 +1,14 @@
+/results/
+/stores/
+/models/
+/.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.partial
+*.tmp
+.run.lock
+/docs/course/
+/part3/HANDOFF.md
+/part3/RESUME.md

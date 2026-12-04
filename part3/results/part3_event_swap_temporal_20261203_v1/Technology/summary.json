@@ -1,0 +1,36 @@
+{
+  "split": "dev",
+  "domain": "Technology",
+  "local_judge": false,
+  "cells": [
+    {
+      "method": "hybrid_evidence_relevance",
+      "qtype": "temporal",
+      "total": 11
+    },
+    {
+      "method": "hybrid_evidence_complement",
+      "qtype": "temporal",
+      "total": 11
+    }
+  ],
+  "overall": {
+    "hybrid_evidence_relevance": {
+      "total": 11,
+      "mean_retrieval_seconds": 0.4420465156361553,
+      "mean_query_embedding_seconds": 0.039646188545620215
+    },
+    "hybrid_evidence_complement": {
+      "total": 11,
+      "mean_retrieval_seconds": 0.010611797908661008,
+      "mean_query_embedding_seconds": 0.039646188545620215
+    }
+  },
+  "e5_cache_id": "f7ce9eeaa977feba2dc6",
+  "reply_graph": {
+    "reply_edges": 23401
+  },
+  "setup_seconds": 6.538495422999404,
+  "wall_seconds": 11.971607788998881,
+  "peak_cuda_allocated_bytes": 450734592
+}

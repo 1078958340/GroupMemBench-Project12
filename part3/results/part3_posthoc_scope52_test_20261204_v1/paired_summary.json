@@ -1,0 +1,144 @@
+{
+  "counts": {
+    "abstention": {
+      "bm25": [
+        4,
+        6
+      ],
+      "dense": [
+        4,
+        6
+      ],
+      "hybrid_scope_budget_topic": [
+        4,
+        6
+      ],
+      "hybrid_scope_query": [
+        4,
+        6
+      ]
+    },
+    "knowledge_update": {
+      "bm25": [
+        1,
+        7
+      ],
+      "dense": [
+        1,
+        7
+      ],
+      "hybrid_scope_budget_topic": [
+        1,
+        7
+      ],
+      "hybrid_scope_query": [
+        1,
+        7
+      ]
+    },
+    "multi_hop": {
+      "bm25": [
+        4,
+        9
+      ],
+      "dense": [
+        3,
+        9
+      ],
+      "hybrid_scope_budget_topic": [
+        4,
+        9
+      ],
+      "hybrid_scope_query": [
+        4,
+        9
+      ]
+    },
+    "temporal": {
+      "bm25": [
+        1,
+        8
+      ],
+      "dense": [
+        1,
+        8
+      ],
+      "hybrid_scope_budget_topic": [
+        1,
+        8
+      ],
+      "hybrid_scope_query": [
+        1,
+        8
+      ]
+    },
+    "term_ambiguity": {
+      "bm25": [
+        2,
+        8
+      ],
+      "dense": [
+        1,
+        8
+      ],
+      "hybrid_scope_budget_topic": [
+        1,
+        8
+      ],
+      "hybrid_scope_query": [
+        1,
+        8
+      ]
+    },
+    "user_implicit": {
+      "bm25": [
+        1,
+        5
+      ],
+      "dense": [
+        2,
+        5
+      ],
+      "hybrid_scope_budget_topic": [
+        0,
+        5
+      ],
+      "hybrid_scope_query": [
+        1,
+        5
+      ]
+    },
+    "overall": {
+      "bm25": [
+        13,
+        43
+      ],
+      "dense": [
+        12,
+        43
+      ],
+      "hybrid_scope_budget_topic": [
+        11,
+        43
+      ],
+      "hybrid_scope_query": [
+        12,
+        43
+      ]
+    }
+  },
+  "archived52_vs": {
+    "bm25": {
+      "gains": 0,
+      "losses": 1
+    },
+    "dense": {
+      "gains": 4,
+      "losses": 4
+    },
+    "hybrid_scope_budget_topic": {
+      "gains": 1,
+      "losses": 0
+    }
+  }
+}

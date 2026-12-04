@@ -1,0 +1,8 @@
+{
+  "baselines/rag_common/eval_lib.py": "d179174e3537213ce588f0e6cf35c9f16aeab13ff2e8aa9cf33e31d116c5d9b4",
+  "baselines/bm25/eval_benchmark.py": "fab0cf06e054131fc3fe0e1cbd932621011fb2c4249cec099f8159202bf97c71",
+  "baselines/text_embedding_3_large/eval_benchmark.py": "3971627bdd4e7791e05493a12b68e4bb0d8c316caf9c5cdda93ac88aae7251bc",
+  "prompts/hipporag_agent_system.txt": "c2019778844ba90e854d80bf25a9a0a316c50538acb9c12ce6dd070b7013865d",
+  "prompts/hipporag_judge_system.txt": "abcd96fd2df5eff8d4d32d516da7d84847478a03928d39456f54770657966fc1",
+  "llm_utils.py": "92201990a07932adcfd38744d095d1a354e531d2772a44a85420aad50845c560"
+}

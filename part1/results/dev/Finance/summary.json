@@ -1,0 +1,104 @@
+{
+  "split": "dev",
+  "local_judge": true,
+  "cells": [
+    {
+      "method": "bm25",
+      "qtype": "abstention",
+      "total": 9,
+      "correct": 8,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "knowledge_update",
+      "total": 10,
+      "correct": 5,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "multi_hop",
+      "total": 14,
+      "correct": 6,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "temporal",
+      "total": 14,
+      "correct": 3,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "term_ambiguity",
+      "total": 14,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "bm25",
+      "qtype": "user_implicit",
+      "total": 4,
+      "correct": 3,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "abstention",
+      "total": 9,
+      "correct": 6,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "knowledge_update",
+      "total": 10,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "multi_hop",
+      "total": 14,
+      "correct": 7,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "temporal",
+      "total": 14,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "term_ambiguity",
+      "total": 14,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "user_implicit",
+      "total": 4,
+      "correct": 2,
+      "unclear": 0
+    }
+  ],
+  "overall": {
+    "bm25": {
+      "correct": 29,
+      "total": 65,
+      "accuracy": 0.4461538461538462,
+      "unclear": 0
+    },
+    "dense": {
+      "correct": 27,
+      "total": 65,
+      "accuracy": 0.4153846153846154,
+      "unclear": 0
+    }
+  }
+}

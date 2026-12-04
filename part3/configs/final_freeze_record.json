@@ -1,0 +1,56 @@
+{
+  "frozen_at": "2026-12-01T22:10:15+08:00",
+  "method": "hybrid_scope_query",
+  "analysis_use": "validation after selection on development",
+  "validation": {
+    "dev": {
+      "run_id": "part3_scope_dev_v2",
+      "total": 128,
+      "correct": {
+        "bm25": 48,
+        "dense": 40,
+        "hybrid_scope_query": 52
+      },
+      "summary_sha256": {
+        "Finance": "e76bc010a9338ef909af37833c4c94cb8fdd924422e6f3da97cf24845ff229d8",
+        "Technology": "11c2dd01accddaa8035152b66a8b7da37eee18b6b5c567833cd6eceee269a83a"
+      }
+    },
+    "analysis": {
+      "run_id": "part3_scope_analysis_v1",
+      "total": 256,
+      "correct": {
+        "bm25": 80,
+        "dense": 73,
+        "hybrid_scope_query": 81
+      },
+      "summary_sha256": {
+        "Finance": "4837fdbcde70e3ee6f99c0422630253a88ad5d586e790f30a7d410f557a3f126",
+        "Technology": "22422ec45c63c3170f8ccf4a0b5d590961c080e3e4bbe327d61ab8b0f13dec56"
+      }
+    }
+  },
+  "split_manifest_sha256": "473cde81d4f27757bab28e33f7236755c20a94d9c90030a0d406dc270c2b5dfd",
+  "retrieval_config_sha256": "a1cb0d9f57ebeeed3482bd89598b442384417940fe7398ea4adafc057fad2829",
+  "source_sha256": {
+    "nlp12_part3/__init__.py": "54445a78ff0a85619cc30897930dda8641170dc62d7af5f8ad23e92d91d90686",
+    "nlp12_part3/batch_qa.py": "a35b5bf7c62d95848061553683eb12b3943219e7005d011476889babee617a08",
+    "nlp12_part3/hybrid.py": "89454cf44f4d7412d7d98b0285b67359f620869cd5eecd826d7e076caf657e00",
+    "nlp12_part3/replay.py": "5e68d269a0b49c4f0c2b05504cab11fa4a7ede56e6f4e69d5b8e48e8de434685",
+    "nlp12_part3/retrieval.py": "6331f27d5feef7382e9d88553a72263b87c60a3703439dc4b07b9ecef4588f16",
+    "nlp12_part3/run.py": "e7169036df8e25165ee1973a84348f6826f4a614f79a59eceba991a3494eeb23",
+    "nlp12_part3/runtime.py": "b3e106ad40654a8959ddc1fb57c9ef5c6b3e032a094acf642712c965aa9b0c42",
+    "nlp12_local/__init__.py": "4c5dc90c6fb3a57e08420f26ee23b37ffb414211761c7d3280f8b2a0cfb39626",
+    "nlp12_local/local_models.py": "304f8b0146785f6380dccaf8037706213f81f652e8d3124a5991695f5e5cc65e",
+    "nlp12_local/prepare_splits.py": "aeea618cecbf3f5e0362d54c1aad0b320c73a7904a3a4e18d6d4fad9af3bcc3e",
+    "nlp12_local/run_baselines.py": "16161061375d2c695f2bce07df88e4f71241150116c3a77a9017bfed5f4958b9"
+  },
+  "top_k": 10,
+  "test_qa_batch_size": 16,
+  "test_run_id": "part3_scope_test_v1",
+  "test_methods": [
+    "bm25",
+    "dense",
+    "hybrid_scope_query"
+  ]
+}

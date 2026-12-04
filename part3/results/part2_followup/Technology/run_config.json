@@ -1,0 +1,159 @@
+{
+  "domain": "Technology",
+  "split": "dev",
+  "methods": [
+    "bm25",
+    "hybrid_scope_query",
+    "repair_update",
+    "repair_coverage",
+    "repair_priority",
+    "repair_resolved_date"
+  ],
+  "top_k": 10,
+  "retrieval_only": false,
+  "seed": 42,
+  "retrieval": {
+    "pool_size": 20,
+    "seed_count": 10,
+    "max_hops": 2,
+    "max_children": 4,
+    "speaker_weight": 0.12,
+    "group_weight": 0.1,
+    "reply_weight": 0.18,
+    "revision_weight": 0.24,
+    "redundancy_weight": 0.18,
+    "redundancy_threshold": 0.88
+  },
+  "qa_batch_size": 16,
+  "reused_runs": [
+    "part3_scope_dev_v2",
+    "part3_part2_pilot_v1"
+  ],
+  "split_manifest_sha256": "473cde81d4f27757bab28e33f7236755c20a94d9c90030a0d406dc270c2b5dfd",
+  "conversation_sha256": "b2b5b816475a11c11c3ff80bfcfcb157c9ed5f793cd92f0a76d90253d22f9c5d",
+  "selected_question_ids": {
+    "abstention": [
+      "abstention_4",
+      "abstention_42",
+      "abstention_27"
+    ],
+    "knowledge_update": [
+      "knowledge_update_34",
+      "knowledge_update_18",
+      "knowledge_update_15",
+      "knowledge_update_24"
+    ],
+    "multi_hop": [
+      "multi_hop_23",
+      "multi_hop_25",
+      "multi_hop_5",
+      "multi_hop_39"
+    ],
+    "temporal": [
+      "temporal_37",
+      "temporal_27",
+      "temporal_13",
+      "temporal_34"
+    ],
+    "term_ambiguity": [
+      "term_ambiguity_19",
+      "term_ambiguity_4",
+      "term_ambiguity_34",
+      "term_ambiguity_18",
+      "term_ambiguity_39",
+      "term_ambiguity_6"
+    ],
+    "user_implicit": [
+      "user_implicit_2",
+      "user_implicit_8",
+      "user_implicit_22"
+    ]
+  },
+  "upstream": {
+    "baselines/rag_common/eval_lib.py": "d179174e3537213ce588f0e6cf35c9f16aeab13ff2e8aa9cf33e31d116c5d9b4",
+    "baselines/bm25/eval_benchmark.py": "fab0cf06e054131fc3fe0e1cbd932621011fb2c4249cec099f8159202bf97c71",
+    "baselines/text_embedding_3_large/eval_benchmark.py": "3971627bdd4e7791e05493a12b68e4bb0d8c316caf9c5cdda93ac88aae7251bc",
+    "prompts/hipporag_agent_system.txt": "c2019778844ba90e854d80bf25a9a0a316c50538acb9c12ce6dd070b7013865d",
+    "prompts/hipporag_judge_system.txt": "abcd96fd2df5eff8d4d32d516da7d84847478a03928d39456f54770657966fc1",
+    "llm_utils.py": "92201990a07932adcfd38744d095d1a354e531d2772a44a85420aad50845c560"
+  },
+  "python": "3.11.18",
+  "device": "NVIDIA RTX A6000",
+  "cuda_runtime": "12.8",
+  "models": {
+    "qwen_path": "/home/user/models/Qwen3-8B",
+    "e5_path": "/home/user/models/e5-base-v2",
+    "qwen_config_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "qwen_weights": {
+      "model-00001-of-00005.safetensors": {
+        "bytes": 3996250744,
+        "mtime_ns": 1795682899964686572
+      },
+      "model-00002-of-00005.safetensors": {
+        "bytes": 3993160032,
+        "mtime_ns": 1795683231671812187
+      },
+      "model-00003-of-00005.safetensors": {
+        "bytes": 3959604768,
+        "mtime_ns": 1795683560793012884
+      },
+      "model-00004-of-00005.safetensors": {
+        "bytes": 3187841392,
+        "mtime_ns": 1795683825590791912
+      },
+      "model-00005-of-00005.safetensors": {
+        "bytes": 1244659840,
+        "mtime_ns": 1795683931731631876
+      }
+    },
+    "e5_config_sha256": "01cc39aa39538a8179aa131c8a16adc03b506c92009f091502e4eb0c702f5f78",
+    "e5_weights": {
+      "model.safetensors": {
+        "bytes": 437955512,
+        "mtime_ns": 1795684076196857927
+      }
+    },
+    "generation": {
+      "thinking": false,
+      "do_sample": false,
+      "precision": "bfloat16",
+      "agent_max_new_tokens": 512,
+      "judge_max_new_tokens": 256,
+      "max_input_tokens": 16384
+    },
+    "embedding": {
+      "dimension": 768,
+      "max_length": 512,
+      "pooling": "masked_mean",
+      "normalized": true,
+      "batch_size": 16,
+      "prefixes": [
+        "query: ",
+        "passage: "
+      ]
+    },
+    "versions": {
+      "torch": "2.9.1+cu128",
+      "transformers": "4.57.1",
+      "accelerate": "1.11.0",
+      "huggingface-hub": "0.36.0",
+      "tokenizers": "0.22.1",
+      "numpy": "2.2.6",
+      "rank-bm25": "0.2.2"
+    }
+  },
+  "sources": {
+    "nlp12_part3/__init__.py": "54445a78ff0a85619cc30897930dda8641170dc62d7af5f8ad23e92d91d90686",
+    "nlp12_part3/batch_qa.py": "983373d432611d19b9c98f34766daf2faeabf2dd1a92a57d991df17927b09fc0",
+    "nlp12_part3/hybrid.py": "0f3fe5c58ce288f337fdee3043f622a72953edadb1c629ee3a6be3d326eebdad",
+    "nlp12_part3/repair.py": "095d18b2e3016d04c41fe77b76467b4dd34cea855c219e3acdfdd5a22c6b0dd6",
+    "nlp12_part3/replay.py": "76b72f449b0296d4a5620edc58d5c0426decb9d70b1989a38d3c7dcd3009691c",
+    "nlp12_part3/retrieval.py": "6331f27d5feef7382e9d88553a72263b87c60a3703439dc4b07b9ecef4588f16",
+    "nlp12_part3/run.py": "e614d31f196677378641126cba6a1ddd6b7f56171df4cb68aa9f11c3e7360e3b",
+    "nlp12_part3/runtime.py": "b3e106ad40654a8959ddc1fb57c9ef5c6b3e032a094acf642712c965aa9b0c42",
+    "nlp12_local/__init__.py": "4c5dc90c6fb3a57e08420f26ee23b37ffb414211761c7d3280f8b2a0cfb39626",
+    "nlp12_local/local_models.py": "304f8b0146785f6380dccaf8037706213f81f652e8d3124a5991695f5e5cc65e",
+    "nlp12_local/prepare_splits.py": "aeea618cecbf3f5e0362d54c1aad0b320c73a7904a3a4e18d6d4fad9af3bcc3e",
+    "nlp12_local/run_baselines.py": "16161061375d2c695f2bce07df88e4f71241150116c3a77a9017bfed5f4958b9"
+  }
+}

@@ -1,0 +1,39 @@
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.05s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.08s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.08s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:04<00:01,  1.01s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.31it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.12it/s]
+Technology/test/bm25: 22 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/22 answered and judged
+  22/22 answered and judged
+{
+  "bm25": {
+    "total": 22,
+    "correct": 4,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.35454936799992126,
+    "mean_query_embedding_seconds": 0.0,
+    "accuracy": 0.18181818181818182,
+    "answer": {
+      "input_tokens": 41262,
+      "generated_tokens": 4252,
+      "total_seconds": 97.28043718100159,
+      "length_stops": 1,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 22
+    },
+    "judge": {
+      "input_tokens": 4226,
+      "generated_tokens": 2374,
+      "total_seconds": 24.662881960000963,
+      "length_stops": 0,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 22
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_final57_test_20261204_v1/.work-umtwzm8w/results/nlp12/bm25/Technology

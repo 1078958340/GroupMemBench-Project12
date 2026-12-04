@@ -1,0 +1,82 @@
+{
+  "split": "analysis",
+  "domain": "Finance",
+  "local_judge": true,
+  "cells": [
+    {
+      "method": "dense",
+      "qtype": "abstention",
+      "total": 17,
+      "correct": 9,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "knowledge_update",
+      "total": 19,
+      "correct": 3,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "multi_hop",
+      "total": 29,
+      "correct": 14,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "temporal",
+      "total": 27,
+      "correct": 4,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "term_ambiguity",
+      "total": 27,
+      "correct": 5,
+      "unclear": 0
+    },
+    {
+      "method": "dense",
+      "qtype": "user_implicit",
+      "total": 9,
+      "correct": 5,
+      "unclear": 0
+    }
+  ],
+  "overall": {
+    "dense": {
+      "total": 128,
+      "correct": 40,
+      "unclear": 0,
+      "mean_retrieval_seconds": 0.007198798265505957,
+      "mean_query_embedding_seconds": 0.013361446398448606,
+      "accuracy": 0.3125,
+      "answer": {
+        "input_tokens": 245871,
+        "generated_tokens": 22529,
+        "total_seconds": 490.3967985189993,
+        "length_stops": 5,
+        "exact_prompt_reuses": 0,
+        "calls_with_token_counts": 128
+      },
+      "judge": {
+        "input_tokens": 22666,
+        "generated_tokens": 13221,
+        "total_seconds": 92.50773626500086,
+        "length_stops": 0,
+        "exact_prompt_reuses": 0,
+        "calls_with_token_counts": 128
+      }
+    }
+  },
+  "e5_cache_id": "de1fc5fda60cecba8862",
+  "reply_graph": {
+    "reply_edges": 23236
+  },
+  "setup_seconds": 9.181472510001186,
+  "wall_seconds": 594.8421407409987,
+  "peak_cuda_allocated_bytes": 26294915072
+}

@@ -1,0 +1,68 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Finance/dev/hybrid_scope_budget_topic: 6 questions
+Finance/dev/hybrid_scope_tail57: 6 questions
+Finance/dev/hybrid_scope_first: 6 questions
+Finance/dev/hybrid_scope_relation: 6 questions
+Finance/dev/hybrid_scope_deduplicate: 6 questions
+{
+  "hybrid_scope_budget_topic": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.44291164650045783,
+    "mean_query_embedding_seconds": 0.0629054381667326
+  },
+  "hybrid_scope_tail57": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.0010900336674239952,
+    "mean_query_embedding_seconds": 0.0629054381667326
+  },
+  "hybrid_scope_first": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.0003830734998094461,
+    "mean_query_embedding_seconds": 0.0629054381667326
+  },
+  "hybrid_scope_relation": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.013179295332520269,
+    "mean_query_embedding_seconds": 0.0629054381667326
+  },
+  "hybrid_scope_deduplicate": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.026273160500447073,
+    "mean_query_embedding_seconds": 0.0629054381667326
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_ablation_smoke_20261203_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Technology/dev/hybrid_scope_budget_topic: 6 questions
+Technology/dev/hybrid_scope_tail57: 6 questions
+Technology/dev/hybrid_scope_first: 6 questions
+Technology/dev/hybrid_scope_relation: 6 questions
+Technology/dev/hybrid_scope_deduplicate: 6 questions
+{
+  "hybrid_scope_budget_topic": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.5018159761669571,
+    "mean_query_embedding_seconds": 0.0632867705001748
+  },
+  "hybrid_scope_tail57": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.0008663496670730334,
+    "mean_query_embedding_seconds": 0.0632867705001748
+  },
+  "hybrid_scope_first": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.0005102841660118429,
+    "mean_query_embedding_seconds": 0.0632867705001748
+  },
+  "hybrid_scope_relation": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.0016108425006677862,
+    "mean_query_embedding_seconds": 0.0632867705001748
+  },
+  "hybrid_scope_deduplicate": {
+    "total": 6,
+    "mean_retrieval_seconds": 0.00550982499892901,
+    "mean_query_embedding_seconds": 0.0632867705001748
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_ablation_smoke_20261203_v1/Technology

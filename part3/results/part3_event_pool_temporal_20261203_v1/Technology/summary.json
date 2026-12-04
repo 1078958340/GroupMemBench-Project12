@@ -1,0 +1,26 @@
+{
+  "split": "dev",
+  "domain": "Technology",
+  "local_judge": false,
+  "cells": [
+    {
+      "method": "hybrid_evidence_pool",
+      "qtype": "temporal",
+      "total": 11
+    }
+  ],
+  "overall": {
+    "hybrid_evidence_pool": {
+      "total": 11,
+      "mean_retrieval_seconds": 0.4462164422725023,
+      "mean_query_embedding_seconds": 0.039852238544964086
+    }
+  },
+  "e5_cache_id": "f7ce9eeaa977feba2dc6",
+  "reply_graph": {
+    "reply_edges": 23401
+  },
+  "setup_seconds": 6.4501448910014005,
+  "wall_seconds": 11.805227472001206,
+  "peak_cuda_allocated_bytes": 450734592
+}

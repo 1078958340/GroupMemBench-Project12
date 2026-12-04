@@ -1,0 +1,36 @@
+{
+  "split": "dev",
+  "question_type": "temporal",
+  "criteria": "逐题回查原始聊天。支持消息把所问动作或交付物与参考日期联系起来。相对日期由原消息时间戳和措辞确定，日期格式模板和其他事项的同日提醒不计入。记录的是已核实的支持消息，用于离线命中检查。",
+  "cases": {
+    "Finance": {
+      "temporal_5": ["Msg_2490", "Msg_2632", "Msg_3062"],
+      "temporal_45": ["Msg_1755"],
+      "temporal_16": ["Msg_16511"],
+      "temporal_38": ["Msg_1945"],
+      "temporal_36": ["Msg_23567", "Msg_14057", "Msg_24605", "Msg_23478", "Msg_15088", "Msg_13767"],
+      "temporal_17": ["Msg_25347", "Msg_24256", "Msg_24559"],
+      "temporal_34": ["Msg_18926"],
+      "temporal_43": ["Msg_5957"],
+      "temporal_30": ["Msg_10293", "Msg_10550", "Msg_10725"],
+      "temporal_2": ["Msg_29415", "Msg_29854"],
+      "temporal_20": ["Msg_2150"],
+      "temporal_22": ["Msg_28171"],
+      "temporal_37": ["Msg_25002", "Msg_11576"],
+      "temporal_7": ["Msg_11264", "Msg_17325", "Msg_27742", "Msg_21214", "Msg_20981", "Msg_17751"]
+    },
+    "Technology": {
+      "temporal_10": ["Msg_3428", "Msg_3312"],
+      "temporal_37": ["Msg_11668", "Msg_11790", "Msg_11758", "Msg_11918", "Msg_12382", "Msg_12001", "Msg_12529"],
+      "temporal_6": ["Msg_25668", "Msg_25752", "Msg_25753", "Msg_25805", "Msg_25751", "Msg_25977", "Msg_26198"],
+      "temporal_16": ["Msg_19501", "Msg_20487", "Msg_20685", "Msg_20319", "Msg_20505", "Msg_16539", "Msg_27840", "Msg_25654", "Msg_26384", "Msg_17900"],
+      "temporal_23": ["Msg_21490", "Msg_21016", "Msg_21365"],
+      "temporal_15": ["Msg_17542", "Msg_17585"],
+      "temporal_27": ["Msg_11883"],
+      "temporal_1": ["Msg_26195", "Msg_25050", "Msg_26188", "Msg_26105"],
+      "temporal_13": ["Msg_10106", "Msg_8198"],
+      "temporal_34": ["Msg_7852", "Msg_7860"],
+      "temporal_30": ["Msg_5910", "Msg_4061", "Msg_5935", "Msg_5400", "Msg_3845", "Msg_5066", "Msg_4770"]
+    }
+  }
+}

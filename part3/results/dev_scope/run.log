@@ -1,0 +1,366 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.09it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.10it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.21it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.86it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.51it/s]
+Replayed 426 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_dev_20261201_v1/Finance
+Replayed 58 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_hybrid_pilot_20261201_v1/Finance
+Replayed 13 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_pilot36_v1/Finance
+Finance/dev/bm25: 65 questions
+  16/65 answered and judged
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+Finance/dev/dense: 65 questions
+  16/65 answered and judged
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+Finance/dev/hybrid_scope: 65 questions
+  16/65 answered and judged
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+Finance/dev/hybrid_scope_query: 65 questions
+  16/65 answered and judged
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+Finance/dev/hybrid_scope_intent: 65 questions
+  16/65 answered and judged
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+Finance/dev/hybrid_scope_reply: 65 questions
+  16/65 answered and judged
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+{
+  "bm25": {
+    "total": 65,
+    "correct": 29,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.22068539829241882,
+    "mean_query_embedding_seconds": 0.0,
+    "accuracy": 0.4461538461538462,
+    "answer": {
+      "input_tokens": 121584,
+      "generated_tokens": 9561,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    },
+    "judge": {
+      "input_tokens": 10108,
+      "generated_tokens": 6410,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    }
+  },
+  "dense": {
+    "total": 65,
+    "correct": 24,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.008404070107672641,
+    "mean_query_embedding_seconds": 0.016182344800052727,
+    "accuracy": 0.36923076923076925,
+    "answer": {
+      "input_tokens": 125166,
+      "generated_tokens": 10229,
+      "total_seconds": 0.0,
+      "length_stops": 1,
+      "exact_prompt_reuses": 65
+    },
+    "judge": {
+      "input_tokens": 11361,
+      "generated_tokens": 6888,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    }
+  },
+  "hybrid_scope": {
+    "total": 65,
+    "correct": 31,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.26328384087685736,
+    "mean_query_embedding_seconds": 0.016182344800052727,
+    "accuracy": 0.47692307692307695,
+    "answer": {
+      "input_tokens": 121810,
+      "generated_tokens": 9341,
+      "total_seconds": 6.976107578000665,
+      "length_stops": 0,
+      "exact_prompt_reuses": 64
+    },
+    "judge": {
+      "input_tokens": 10088,
+      "generated_tokens": 6332,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    }
+  },
+  "hybrid_scope_query": {
+    "total": 65,
+    "correct": 31,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.007360855599948151,
+    "mean_query_embedding_seconds": 0.016182344800052727,
+    "accuracy": 0.47692307692307695,
+    "answer": {
+      "input_tokens": 121810,
+      "generated_tokens": 9341,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    },
+    "judge": {
+      "input_tokens": 10088,
+      "generated_tokens": 6332,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    }
+  },
+  "hybrid_scope_intent": {
+    "total": 65,
+    "correct": 31,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00035740756922258206,
+    "mean_query_embedding_seconds": 0.016182344800052727,
+    "accuracy": 0.47692307692307695,
+    "answer": {
+      "input_tokens": 121741,
+      "generated_tokens": 9366,
+      "total_seconds": 6.55700607000108,
+      "length_stops": 0,
+      "exact_prompt_reuses": 64
+    },
+    "judge": {
+      "input_tokens": 10086,
+      "generated_tokens": 6329,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    }
+  },
+  "hybrid_scope_reply": {
+    "total": 65,
+    "correct": 31,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00031614393838726054,
+    "mean_query_embedding_seconds": 0.016182344800052727,
+    "accuracy": 0.47692307692307695,
+    "answer": {
+      "input_tokens": 121810,
+      "generated_tokens": 9341,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    },
+    "judge": {
+      "input_tokens": 10088,
+      "generated_tokens": 6332,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 65
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.07it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.06it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.07it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.30it/s]
+Replayed 449 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_dev_20261201_v1/Technology
+Replayed 61 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_hybrid_pilot_20261201_v1/Technology
+Replayed 19 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_pilot36_v1/Technology
+Technology/dev/bm25: 63 questions
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+Technology/dev/dense: 63 questions
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+Technology/dev/hybrid_scope: 63 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+Technology/dev/hybrid_scope_query: 63 questions
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+Technology/dev/hybrid_scope_intent: 63 questions
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+Technology/dev/hybrid_scope_reply: 63 questions
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+{
+  "bm25": {
+    "total": 63,
+    "correct": 19,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.31079451471423597,
+    "mean_query_embedding_seconds": 0.0,
+    "accuracy": 0.30158730158730157,
+    "answer": {
+      "input_tokens": 115772,
+      "generated_tokens": 10144,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 63
+    },
+    "judge": {
+      "input_tokens": 10154,
+      "generated_tokens": 6478,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 63
+    }
+  },
+  "dense": {
+    "total": 63,
+    "correct": 16,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00777418500004546,
+    "mean_query_embedding_seconds": 0.016025866412660218,
+    "accuracy": 0.25396825396825395,
+    "answer": {
+      "input_tokens": 115816,
+      "generated_tokens": 11957,
+      "total_seconds": 0.0,
+      "length_stops": 3,
+      "exact_prompt_reuses": 63
+    },
+    "judge": {
+      "input_tokens": 10728,
+      "generated_tokens": 6601,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 63
+    }
+  },
+  "hybrid_scope": {
+    "total": 63,
+    "correct": 20,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.27412964742859275,
+    "mean_query_embedding_seconds": 0.016025866412660218,
+    "accuracy": 0.31746031746031744,
+    "answer": {
+      "input_tokens": 115950,
+      "generated_tokens": 10307,
+      "total_seconds": 53.53441322399884,
+      "length_stops": 0,
+      "exact_prompt_reuses": 54
+    },
+    "judge": {
+      "input_tokens": 10247,
+      "generated_tokens": 6483,
+      "total_seconds": 29.06716755799789,
+      "length_stops": 0,
+      "exact_prompt_reuses": 55
+    }
+  },
+  "hybrid_scope_query": {
+    "total": 63,
+    "correct": 21,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.04771001666660364,
+    "mean_query_embedding_seconds": 0.016025866412660218,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 115826,
+      "generated_tokens": 9890,
+      "total_seconds": 13.533717783999238,
+      "length_stops": 0,
+      "exact_prompt_reuses": 59
+    },
+    "judge": {
+      "input_tokens": 10220,
+      "generated_tokens": 6497,
+      "total_seconds": 8.232471822000662,
+      "length_stops": 0,
+      "exact_prompt_reuses": 61
+    }
+  },
+  "hybrid_scope_intent": {
+    "total": 63,
+    "correct": 20,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0004284350634407019,
+    "mean_query_embedding_seconds": 0.016025866412660218,
+    "accuracy": 0.31746031746031744,
+    "answer": {
+      "input_tokens": 115906,
+      "generated_tokens": 10301,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 63
+    },
+    "judge": {
+      "input_tokens": 10259,
+      "generated_tokens": 6501,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 63
+    }
+  },
+  "hybrid_scope_reply": {
+    "total": 63,
+    "correct": 19,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0003965582380924533,
+    "mean_query_embedding_seconds": 0.016025866412660218,
+    "accuracy": 0.30158730158730157,
+    "answer": {
+      "input_tokens": 115899,
+      "generated_tokens": 10351,
+      "total_seconds": 16.314448277000338,
+      "length_stops": 0,
+      "exact_prompt_reuses": 61
+    },
+    "judge": {
+      "input_tokens": 10161,
+      "generated_tokens": 6408,
+      "total_seconds": 6.480331692000618,
+      "length_stops": 0,
+      "exact_prompt_reuses": 62
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Technology
+| Question type | bm25 | dense | hybrid_scope | hybrid_scope_query | hybrid_scope_intent | hybrid_scope_reply |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| abstention | 14/17 (82.35%) | 11/17 (64.71%) | 14/17 (82.35%) | 14/17 (82.35%) | 14/17 (82.35%) | 14/17 (82.35%) |
+| knowledge_update | 9/21 (42.86%) | 7/21 (33.33%) | 10/21 (47.62%) | 10/21 (47.62%) | 10/21 (47.62%) | 10/21 (47.62%) |
+| multi_hop | 8/26 (30.77%) | 9/26 (34.62%) | 9/26 (34.62%) | 9/26 (34.62%) | 9/26 (34.62%) | 9/26 (34.62%) |
+| temporal | 6/25 (24.00%) | 5/25 (20.00%) | 6/25 (24.00%) | 6/25 (24.00%) | 6/25 (24.00%) | 6/25 (24.00%) |
+| term_ambiguity | 6/27 (22.22%) | 4/27 (14.81%) | 6/27 (22.22%) | 6/27 (22.22%) | 6/27 (22.22%) | 6/27 (22.22%) |
+| user_implicit | 5/12 (41.67%) | 4/12 (33.33%) | 6/12 (50.00%) | 7/12 (58.33%) | 6/12 (50.00%) | 5/12 (41.67%) |
+| overall | 48/128 (37.50%) | 40/128 (31.25%) | 51/128 (39.84%) | 52/128 (40.62%) | 51/128 (39.84%) | 50/128 (39.06%) |
+
+Paired comparison against bm25
+dense: 12 wrong → correct, 20 correct → wrong
+hybrid_scope: 3 wrong → correct, 0 correct → wrong
+hybrid_scope_query: 4 wrong → correct, 0 correct → wrong
+hybrid_scope_intent: 3 wrong → correct, 0 correct → wrong
+hybrid_scope_reply: 3 wrong → correct, 1 correct → wrong
+
+Full development comparison complete

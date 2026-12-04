@@ -1,0 +1,358 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.09s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.09s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.09s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:07<00:01,  1.94s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:08<00:00,  1.47s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:08<00:00,  1.72s/it]
+Replayed 99 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Finance
+Replayed 4 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_part2_pilot_v1/Finance
+Finance/dev/bm25: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/hybrid_scope_query: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/repair_update: 24 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/repair_coverage: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/repair_priority: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/repair_resolved_date: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+{
+  "bm25": {
+    "total": 24,
+    "correct": 11,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.3570684943336649,
+    "mean_query_embedding_seconds": 0.0,
+    "accuracy": 0.4583333333333333,
+    "answer": {
+      "input_tokens": 45192,
+      "generated_tokens": 3814,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3863,
+      "generated_tokens": 2395,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_query": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.36020881462536636,
+    "mean_query_embedding_seconds": 0.02360000616696804,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45378,
+      "generated_tokens": 3760,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3843,
+      "generated_tokens": 2317,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_update": {
+    "total": 24,
+    "correct": 14,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.021382988541214825,
+    "mean_query_embedding_seconds": 0.02360000616696804,
+    "accuracy": 0.5833333333333334,
+    "answer": {
+      "input_tokens": 45494,
+      "generated_tokens": 3724,
+      "total_seconds": 6.625885888999619,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3836,
+      "generated_tokens": 2333,
+      "total_seconds": 5.598086124002293,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_coverage": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.021643237000110577,
+    "mean_query_embedding_seconds": 0.02360000616696804,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45377,
+      "generated_tokens": 3714,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3837,
+      "generated_tokens": 2299,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_priority": {
+    "total": 24,
+    "correct": 12,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.02089839970843362,
+    "mean_query_embedding_seconds": 0.02360000616696804,
+    "accuracy": 0.5,
+    "answer": {
+      "input_tokens": 45378,
+      "generated_tokens": 3794,
+      "total_seconds": 15.353748445002568,
+      "length_stops": 0,
+      "exact_prompt_reuses": 19,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3910,
+      "generated_tokens": 2338,
+      "total_seconds": 6.786287194001488,
+      "length_stops": 0,
+      "exact_prompt_reuses": 21,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_resolved_date": {
+    "total": 24,
+    "correct": 14,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.022960924041096103,
+    "mean_query_embedding_seconds": 0.02360000616696804,
+    "accuracy": 0.5833333333333334,
+    "answer": {
+      "input_tokens": 46046,
+      "generated_tokens": 3629,
+      "total_seconds": 36.298588655998174,
+      "length_stops": 0,
+      "exact_prompt_reuses": 16,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3844,
+      "generated_tokens": 2284,
+      "total_seconds": 7.70668791999924,
+      "length_stops": 0,
+      "exact_prompt_reuses": 22,
+      "calls_with_token_counts": 24
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_part2_followup_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:05,  1.38s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.37s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.37s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.26s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.12s/it]
+Replayed 114 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Technology
+Replayed 11 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_part2_pilot_v1/Technology
+Technology/dev/bm25: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/hybrid_scope_query: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/repair_update: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/repair_coverage: 24 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/repair_priority: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/repair_resolved_date: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+{
+  "bm25": {
+    "total": 24,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.4418707493329445,
+    "mean_query_embedding_seconds": 0.0,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 44267,
+      "generated_tokens": 3756,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3781,
+      "generated_tokens": 2235,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_query": {
+    "total": 24,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.47821437170796344,
+    "mean_query_embedding_seconds": 0.0276705750416113,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 44256,
+      "generated_tokens": 3700,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3807,
+      "generated_tokens": 2288,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_update": {
+    "total": 24,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.06059385995846848,
+    "mean_query_embedding_seconds": 0.0276705750416113,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 44256,
+      "generated_tokens": 3700,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3807,
+      "generated_tokens": 2288,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_coverage": {
+    "total": 24,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.06252674537548349,
+    "mean_query_embedding_seconds": 0.0276705750416113,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 44272,
+      "generated_tokens": 4029,
+      "total_seconds": 4.799920364999707,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3718,
+      "generated_tokens": 2298,
+      "total_seconds": 8.405960047999542,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_priority": {
+    "total": 24,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.06096491399966908,
+    "mean_query_embedding_seconds": 0.0276705750416113,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 44256,
+      "generated_tokens": 3518,
+      "total_seconds": 30.968824488001705,
+      "length_stops": 0,
+      "exact_prompt_reuses": 18,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3805,
+      "generated_tokens": 2289,
+      "total_seconds": 20.57161132699912,
+      "length_stops": 0,
+      "exact_prompt_reuses": 20,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_resolved_date": {
+    "total": 24,
+    "correct": 10,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0505572169173926,
+    "mean_query_embedding_seconds": 0.0276705750416113,
+    "accuracy": 0.4166666666666667,
+    "answer": {
+      "input_tokens": 45191,
+      "generated_tokens": 3637,
+      "total_seconds": 55.71219854000082,
+      "length_stops": 1,
+      "exact_prompt_reuses": 16,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3785,
+      "generated_tokens": 2113,
+      "total_seconds": 6.624443346998305,
+      "length_stops": 0,
+      "exact_prompt_reuses": 20,
+      "calls_with_token_counts": 24
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_part2_followup_v1/Technology
+| Question type | bm25 | hybrid_scope_query | repair_update | repair_coverage | repair_priority | repair_resolved_date |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| abstention | 5/6 (83.33%) | 5/6 (83.33%) | 5/6 (83.33%) | 5/6 (83.33%) | 5/6 (83.33%) | 5/6 (83.33%) |
+| knowledge_update | 3/10 (30.00%) | 3/10 (30.00%) | 4/10 (40.00%) | 4/10 (40.00%) | 3/10 (30.00%) | 3/10 (30.00%) |
+| multi_hop | 3/8 (37.50%) | 4/8 (50.00%) | 4/8 (50.00%) | 3/8 (37.50%) | 4/8 (50.00%) | 5/8 (62.50%) |
+| temporal | 4/9 (44.44%) | 4/9 (44.44%) | 4/9 (44.44%) | 4/9 (44.44%) | 4/9 (44.44%) | 6/9 (66.67%) |
+| term_ambiguity | 2/9 (22.22%) | 2/9 (22.22%) | 2/9 (22.22%) | 2/9 (22.22%) | 1/9 (11.11%) | 2/9 (22.22%) |
+| user_implicit | 2/6 (33.33%) | 3/6 (50.00%) | 3/6 (50.00%) | 3/6 (50.00%) | 3/6 (50.00%) | 3/6 (50.00%) |
+| overall | 19/48 (39.58%) | 21/48 (43.75%) | 22/48 (45.83%) | 21/48 (43.75%) | 20/48 (41.67%) | 24/48 (50.00%) |
+
+Paired comparison against bm25
+hybrid_scope_query: 2 wrong → correct, 0 correct → wrong
+repair_update: 3 wrong → correct, 0 correct → wrong
+repair_coverage: 3 wrong → correct, 1 correct → wrong
+repair_priority: 2 wrong → correct, 1 correct → wrong
+repair_resolved_date: 5 wrong → correct, 0 correct → wrong
+
+Part 2 follow-up pilot complete

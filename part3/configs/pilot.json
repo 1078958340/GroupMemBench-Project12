@@ -1,0 +1,11 @@
+{
+  "pool_size": 20,
+  "seed_count": 10,
+  "max_hops": 2,
+  "max_children": 4,
+  "speaker_weight": 0.12,
+  "group_weight": 0.10,
+  "reply_weight": 0.18,
+  "redundancy_weight": 0.18,
+  "redundancy_threshold": 0.88
+}

@@ -1,0 +1,163 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.01s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.01s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.01s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.07it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.42it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.21it/s]
+Replayed 270 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_combination_dev_20261203_v1/Finance
+Replayed 3 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Finance
+Finance/dev/hybrid_group_content: 65 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/65 answered and judged
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+Finance/dev/hybrid_group_bonus: 65 questions
+  16/65 answered and judged
+  32/65 answered and judged
+  48/65 answered and judged
+  64/65 answered and judged
+  65/65 answered and judged
+{
+  "hybrid_group_content": {
+    "total": 65,
+    "correct": 28,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.5215858364307189,
+    "mean_query_embedding_seconds": 0.016670914799998663,
+    "accuracy": 0.4307692307692308,
+    "answer": {
+      "input_tokens": 122936,
+      "generated_tokens": 8844,
+      "total_seconds": 152.790729620001,
+      "length_stops": 0,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 65
+    },
+    "judge": {
+      "input_tokens": 10369,
+      "generated_tokens": 6499,
+      "total_seconds": 48.54469368399898,
+      "length_stops": 0,
+      "exact_prompt_reuses": 25,
+      "calls_with_token_counts": 65
+    }
+  },
+  "hybrid_group_bonus": {
+    "total": 65,
+    "correct": 27,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00024122687690788342,
+    "mean_query_embedding_seconds": 0.016670914799998663,
+    "accuracy": 0.4153846153846154,
+    "answer": {
+      "input_tokens": 122732,
+      "generated_tokens": 9334,
+      "total_seconds": 71.20230393399834,
+      "length_stops": 0,
+      "exact_prompt_reuses": 45,
+      "calls_with_token_counts": 65
+    },
+    "judge": {
+      "input_tokens": 10559,
+      "generated_tokens": 6539,
+      "total_seconds": 29.28811644399957,
+      "length_stops": 0,
+      "exact_prompt_reuses": 55,
+      "calls_with_token_counts": 65
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_group_ablation_dev_20261203_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.04s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.00s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.09it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.23it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.66it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.35it/s]
+Replayed 296 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_combination_dev_20261203_v1/Technology
+Replayed 17 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Technology
+Technology/dev/hybrid_group_content: 63 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+Technology/dev/hybrid_group_bonus: 63 questions
+  16/63 answered and judged
+  32/63 answered and judged
+  48/63 answered and judged
+  63/63 answered and judged
+{
+  "hybrid_group_content": {
+    "total": 63,
+    "correct": 16,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.5140189828888551,
+    "mean_query_embedding_seconds": 0.014397887888879354,
+    "accuracy": 0.25396825396825395,
+    "answer": {
+      "input_tokens": 115800,
+      "generated_tokens": 10913,
+      "total_seconds": 202.37389869100036,
+      "length_stops": 1,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 63
+    },
+    "judge": {
+      "input_tokens": 10578,
+      "generated_tokens": 6592,
+      "total_seconds": 50.06609548399954,
+      "length_stops": 0,
+      "exact_prompt_reuses": 18,
+      "calls_with_token_counts": 63
+    }
+  },
+  "hybrid_group_bonus": {
+    "total": 63,
+    "correct": 17,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0002501242857789972,
+    "mean_query_embedding_seconds": 0.014397887888879354,
+    "accuracy": 0.2698412698412698,
+    "answer": {
+      "input_tokens": 115873,
+      "generated_tokens": 11119,
+      "total_seconds": 110.02983939000117,
+      "length_stops": 1,
+      "exact_prompt_reuses": 41,
+      "calls_with_token_counts": 63
+    },
+    "judge": {
+      "input_tokens": 10756,
+      "generated_tokens": 6683,
+      "total_seconds": 38.048985426999934,
+      "length_stops": 0,
+      "exact_prompt_reuses": 51,
+      "calls_with_token_counts": 63
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_group_ablation_dev_20261203_v1/Technology
+Validated 128 pairs. Shared candidate pool size 42–64.
+28 membership changes, 17 order-only changes, 28 changes to group counts.
+
+| Slice | A correct | B correct | Wrong → correct | Correct → wrong |
+| --- | ---: | ---: | ---: | ---: |
+| Finance | 28/65 (43.08%) | 27/65 (41.54%) | 2 | 3 |
+| Technology | 16/63 (25.40%) | 17/63 (26.98%) | 2 | 1 |
+| abstention | 10/17 (58.82%) | 11/17 (64.71%) | 1 | 0 |
+| knowledge_update | 9/21 (42.86%) | 10/21 (47.62%) | 1 | 0 |
+| multi_hop | 10/26 (38.46%) | 7/26 (26.92%) | 1 | 4 |
+| temporal | 6/25 (24.00%) | 7/25 (28.00%) | 1 | 0 |
+| term_ambiguity | 4/27 (14.81%) | 4/27 (14.81%) | 0 | 0 |
+| user_implicit | 5/12 (41.67%) | 5/12 (41.67%) | 0 | 0 |
+| Overall | 44/128 (34.38%) | 44/128 (34.38%) | 4 | 4 |
+
+| Target group proxy | Questions | A slots outside | B slots outside | B fewer questions | B more questions |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Named group | 4 | 13 | 13 | 0 | 0 |
+| Phase unique to one group | 53 | 58 | 66 | 3 | 8 |
+| Finance | 29 | 29 | 35 | 2 | 5 |
+| Technology | 28 | 42 | 44 | 1 | 3 |
+| Overall | 57 | 71 | 79 | 3 | 8 |
+
+| Question | Part 2 support IDs in shared pool | A top-10 rank | B top-10 rank |
+| --- | --- | --- | --- |
+| Finance knowledge_update_14 | — | — | — |
+| Technology term_ambiguity_19 | — | — | — |
+| Technology user_implicit_26 | Msg_9070 | Msg_9070 #1 | Msg_9070 #1 |
+| Technology user_implicit_8 | — | — | — |

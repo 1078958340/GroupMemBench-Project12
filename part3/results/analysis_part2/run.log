@@ -1,0 +1,1254 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.08it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.07it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.07it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.30it/s]
+Replayed 519 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_analysis_v1/Finance
+Finance/analysis/bm25: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+Finance/analysis/dense: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+Finance/analysis/hybrid_scope_query: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+Finance/analysis/repair_update_resolved_date: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+{
+  "bm25": {
+    "total": 128,
+    "correct": 40,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.2959021874842449,
+    "mean_query_embedding_seconds": 0.0,
+    "accuracy": 0.3125,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    }
+  },
+  "dense": {
+    "total": 128,
+    "correct": 38,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.007675951827820882,
+    "mean_query_embedding_seconds": 0.013632387398416768,
+    "accuracy": 0.296875,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    }
+  },
+  "hybrid_scope_query": {
+    "total": 128,
+    "correct": 40,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.2660250590625708,
+    "mean_query_embedding_seconds": 0.013632387398416768,
+    "accuracy": 0.3125,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 14
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 9
+    }
+  },
+  "repair_update_resolved_date": {
+    "total": 128,
+    "correct": 45,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.01777808559359073,
+    "mean_query_embedding_seconds": 0.013632387398416768,
+    "accuracy": 0.3515625,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 359.9550875969908,
+      "length_stops": null,
+      "exact_prompt_reuses": 81,
+      "calls_with_token_counts": 56
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 131.59976394401383,
+      "length_stops": null,
+      "exact_prompt_reuses": 99,
+      "calls_with_token_counts": 35
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_part2_analysis_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.10it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.09it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.09it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.34it/s]
+Replayed 521 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_analysis_v1/Technology
+Technology/analysis/bm25: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+Technology/analysis/dense: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+Technology/analysis/hybrid_scope_query: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+Technology/analysis/repair_update_resolved_date: 128 questions
+  1/128 answered and judged
+  2/128 answered and judged
+  3/128 answered and judged
+  4/128 answered and judged
+  5/128 answered and judged
+  6/128 answered and judged
+  7/128 answered and judged
+  8/128 answered and judged
+  9/128 answered and judged
+  10/128 answered and judged
+  11/128 answered and judged
+  12/128 answered and judged
+  13/128 answered and judged
+  14/128 answered and judged
+  15/128 answered and judged
+  16/128 answered and judged
+  17/128 answered and judged
+  18/128 answered and judged
+  19/128 answered and judged
+  20/128 answered and judged
+  21/128 answered and judged
+  22/128 answered and judged
+  23/128 answered and judged
+  24/128 answered and judged
+  25/128 answered and judged
+  26/128 answered and judged
+  27/128 answered and judged
+  28/128 answered and judged
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  29/128 answered and judged
+  30/128 answered and judged
+  31/128 answered and judged
+  32/128 answered and judged
+  33/128 answered and judged
+  34/128 answered and judged
+  35/128 answered and judged
+  36/128 answered and judged
+  37/128 answered and judged
+  38/128 answered and judged
+  39/128 answered and judged
+  40/128 answered and judged
+  41/128 answered and judged
+  42/128 answered and judged
+  43/128 answered and judged
+  44/128 answered and judged
+  45/128 answered and judged
+  46/128 answered and judged
+  47/128 answered and judged
+  48/128 answered and judged
+  49/128 answered and judged
+  50/128 answered and judged
+  51/128 answered and judged
+  52/128 answered and judged
+  53/128 answered and judged
+  54/128 answered and judged
+  55/128 answered and judged
+  56/128 answered and judged
+  57/128 answered and judged
+  58/128 answered and judged
+  59/128 answered and judged
+  60/128 answered and judged
+  61/128 answered and judged
+  62/128 answered and judged
+  63/128 answered and judged
+  64/128 answered and judged
+  65/128 answered and judged
+  66/128 answered and judged
+  67/128 answered and judged
+  68/128 answered and judged
+  69/128 answered and judged
+  70/128 answered and judged
+  71/128 answered and judged
+  72/128 answered and judged
+  73/128 answered and judged
+  74/128 answered and judged
+  75/128 answered and judged
+  76/128 answered and judged
+  77/128 answered and judged
+  78/128 answered and judged
+  79/128 answered and judged
+  80/128 answered and judged
+  81/128 answered and judged
+  82/128 answered and judged
+  83/128 answered and judged
+  84/128 answered and judged
+  85/128 answered and judged
+  86/128 answered and judged
+  87/128 answered and judged
+  88/128 answered and judged
+  89/128 answered and judged
+  90/128 answered and judged
+  91/128 answered and judged
+  92/128 answered and judged
+  93/128 answered and judged
+  94/128 answered and judged
+  95/128 answered and judged
+  96/128 answered and judged
+  97/128 answered and judged
+  98/128 answered and judged
+  99/128 answered and judged
+  100/128 answered and judged
+  101/128 answered and judged
+  102/128 answered and judged
+  103/128 answered and judged
+  104/128 answered and judged
+  105/128 answered and judged
+  106/128 answered and judged
+  107/128 answered and judged
+  108/128 answered and judged
+  109/128 answered and judged
+  110/128 answered and judged
+  111/128 answered and judged
+  112/128 answered and judged
+  113/128 answered and judged
+  114/128 answered and judged
+  115/128 answered and judged
+  116/128 answered and judged
+  117/128 answered and judged
+  118/128 answered and judged
+  119/128 answered and judged
+  120/128 answered and judged
+  121/128 answered and judged
+  122/128 answered and judged
+  123/128 answered and judged
+  124/128 answered and judged
+  125/128 answered and judged
+  126/128 answered and judged
+  127/128 answered and judged
+  128/128 answered and judged
+{
+  "bm25": {
+    "total": 128,
+    "correct": 40,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.31663109778119747,
+    "mean_query_embedding_seconds": 0.0,
+    "accuracy": 0.3125,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    }
+  },
+  "dense": {
+    "total": 128,
+    "correct": 35,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.007857981101608402,
+    "mean_query_embedding_seconds": 0.013658864234429302,
+    "accuracy": 0.2734375,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 0
+    }
+  },
+  "hybrid_scope_query": {
+    "total": 128,
+    "correct": 41,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.3088970064840737,
+    "mean_query_embedding_seconds": 0.013658864234429302,
+    "accuracy": 0.3203125,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 10
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 0.0,
+      "length_stops": null,
+      "exact_prompt_reuses": 128,
+      "calls_with_token_counts": 8
+    }
+  },
+  "repair_update_resolved_date": {
+    "total": 128,
+    "correct": 48,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.01935665624222338,
+    "mean_query_embedding_seconds": 0.013658864234429302,
+    "accuracy": 0.375,
+    "answer": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 349.2645145000024,
+      "length_stops": null,
+      "exact_prompt_reuses": 99,
+      "calls_with_token_counts": 39
+    },
+    "judge": {
+      "input_tokens": null,
+      "generated_tokens": null,
+      "total_seconds": 71.18880053199973,
+      "length_stops": null,
+      "exact_prompt_reuses": 113,
+      "calls_with_token_counts": 23
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_part2_analysis_v1/Technology
+| Question type | bm25 | dense | hybrid_scope_query | repair_update_resolved_date |
+| --- | ---: | ---: | ---: | ---: |
+| abstention | 23/34 (67.65%) | 19/34 (55.88%) | 23/34 (67.65%) | 23/34 (67.65%) |
+| knowledge_update | 10/40 (25.00%) | 9/40 (22.50%) | 10/40 (25.00%) | 11/40 (27.50%) |
+| multi_hop | 19/54 (35.19%) | 16/54 (29.63%) | 19/54 (35.19%) | 20/54 (37.04%) |
+| temporal | 14/49 (28.57%) | 8/49 (16.33%) | 14/49 (28.57%) | 21/49 (42.86%) |
+| term_ambiguity | 2/53 (3.77%) | 9/53 (16.98%) | 2/53 (3.77%) | 5/53 (9.43%) |
+| user_implicit | 12/26 (46.15%) | 12/26 (46.15%) | 13/26 (50.00%) | 13/26 (50.00%) |
+| overall | 80/256 (31.25%) | 73/256 (28.52%) | 81/256 (31.64%) | 93/256 (36.33%) |
+
+Paired comparison against bm25
+dense: 24 wrong → correct, 31 correct → wrong
+hybrid_scope_query: 1 wrong → correct, 0 correct → wrong
+repair_update_resolved_date: 15 wrong → correct, 2 correct → wrong
+
+Part 2 full analysis comparison complete

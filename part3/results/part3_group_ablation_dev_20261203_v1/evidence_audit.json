@@ -1,0 +1,673 @@
+{
+  "split": "dev",
+  "run": "part3_group_ablation_dev_20261203_v1",
+  "criteria": "核对全部发生 top-10 消息进出的题。消息必须在题目所问的对象、动作和约束下直接支持参考答案的一项关键事实。仅涉及同群近义讨论、其他动作的相同日期或未回答所问事实的提案，记为间接证据。这里只统计进出前十的支持消息。",
+  "counts": {
+    "questions_with_membership_change": 28,
+    "A_only": {
+      "messages_reviewed": 33,
+      "direct_support_messages": 3,
+      "questions_with_direct_support_messages": 2
+    },
+    "B_only": {
+      "messages_reviewed": 33,
+      "direct_support_messages": 2,
+      "questions_with_direct_support_messages": 2
+    }
+  },
+  "records": [
+    {
+      "domain": "Finance",
+      "question_type": "abstention",
+      "question_id": "abstention_46",
+      "A_only": [
+        {
+          "id": "Msg_3974",
+          "rank": 9,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_19837",
+          "rank": 8,
+          "group": "AML (Anti-Money Laundering) Project",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_26",
+      "A_only": [
+        {
+          "id": "Msg_18023",
+          "rank": 6,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": true,
+          "note": "同一阶段直接明确 7 月 17 日为目标日期。"
+        },
+        {
+          "id": "Msg_1232",
+          "rank": 10,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": true,
+          "note": "同一阶段说明方案 A 能保持 7 月 17 日的目标进度。"
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_26951",
+          "rank": 9,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_14139",
+          "rank": 10,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_38",
+      "A_only": [
+        {
+          "id": "Msg_18765",
+          "rank": 10,
+          "group": "Customer Onboarding Optimization",
+          "direct_support": true,
+          "note": "Compliance Review Gate 的原话明确说明要保住 6 月 28 日。"
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_14238",
+          "rank": 10,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_28",
+      "A_only": [
+        {
+          "id": "Msg_5010",
+          "rank": 9,
+          "group": "Financial Reporting Automation",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_16021",
+          "rank": 10,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_2",
+      "A_only": [
+        {
+          "id": "Msg_13885",
+          "rank": 10,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_20478",
+          "rank": 9,
+          "group": "Financial Reporting Automation",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_3",
+      "A_only": [
+        {
+          "id": "Msg_25497",
+          "rank": 9,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_23687",
+          "rank": 10,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_26951",
+          "rank": 7,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_27295",
+          "rank": 8,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_35",
+      "A_only": [
+        {
+          "id": "Msg_16617",
+          "rank": 9,
+          "group": "Customer Onboarding Optimization",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_9231",
+          "rank": 10,
+          "group": "Customer Onboarding Optimization",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_14870",
+          "rank": 9,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_13541",
+          "rank": 10,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "temporal",
+      "question_id": "temporal_45",
+      "A_only": [
+        {
+          "id": "Msg_26998",
+          "rank": 10,
+          "group": "Treasury Management System Implementation",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_14139",
+          "rank": 9,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "temporal",
+      "question_id": "temporal_43",
+      "A_only": [
+        {
+          "id": "Msg_322",
+          "rank": 8,
+          "group": "Treasury Management System Implementation",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_12899",
+          "rank": 10,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "temporal",
+      "question_id": "temporal_30",
+      "A_only": [
+        {
+          "id": "Msg_7990",
+          "rank": 8,
+          "group": "AML (Anti-Money Laundering) Project",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_28817",
+          "rank": 10,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "temporal",
+      "question_id": "temporal_37",
+      "A_only": [
+        {
+          "id": "Msg_908",
+          "rank": 10,
+          "group": "Sustainable Finance Strategy",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_22925",
+          "rank": 10,
+          "group": "Regulatory Compliance Program",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "term_ambiguity",
+      "question_id": "term_ambiguity_36",
+      "A_only": [
+        {
+          "id": "Msg_11185",
+          "rank": 9,
+          "group": "AML (Anti-Money Laundering) Project",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_14452",
+          "rank": 10,
+          "group": "Financial Reporting Automation",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Finance",
+      "question_type": "term_ambiguity",
+      "question_id": "term_ambiguity_9",
+      "A_only": [
+        {
+          "id": "Msg_25481",
+          "rank": 10,
+          "group": "Financial Reporting Automation",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_2047",
+          "rank": 10,
+          "group": "Customer Onboarding Optimization",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "abstention",
+      "question_id": "abstention_38",
+      "A_only": [
+        {
+          "id": "Msg_4382",
+          "rank": 10,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_12208",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "abstention",
+      "question_id": "abstention_37",
+      "A_only": [
+        {
+          "id": "Msg_2465",
+          "rank": 7,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_5037",
+          "rank": 9,
+          "group": "EmergencyResponseAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "knowledge_update",
+      "question_id": "knowledge_update_34",
+      "A_only": [
+        {
+          "id": "Msg_15235",
+          "rank": 10,
+          "group": "MeetingScheduleAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_2006",
+          "rank": 9,
+          "group": "MonitoringAgent",
+          "direct_support": true,
+          "note": "MonitoringAgent 的消息说明 outcome 与 correlation ID 稳定条件，以及三种流量分类，直接支持参考回答。"
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "knowledge_update",
+      "question_id": "knowledge_update_18",
+      "A_only": [
+        {
+          "id": "Msg_9413",
+          "rank": 10,
+          "group": "CodeReviewAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_4930",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": true,
+          "note": "通知适配器上下文中写出完整的复合键 violation_code + owner + retry_attempt，可直接支持所问的键结构。"
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "knowledge_update",
+      "question_id": "knowledge_update_14",
+      "A_only": [
+        {
+          "id": "Msg_3070",
+          "rank": 10,
+          "group": "StatusReportAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_17619",
+          "rank": 10,
+          "group": "MeetingScheduleAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "knowledge_update",
+      "question_id": "knowledge_update_15",
+      "A_only": [
+        {
+          "id": "Msg_8411",
+          "rank": 9,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_15186",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_11",
+      "A_only": [
+        {
+          "id": "Msg_22616",
+          "rank": 10,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_22560",
+          "rank": 10,
+          "group": "CodeReviewAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_22",
+      "A_only": [
+        {
+          "id": "Msg_5326",
+          "rank": 10,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_18347",
+          "rank": 10,
+          "group": "CodeReviewAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_20",
+      "A_only": [
+        {
+          "id": "Msg_10824",
+          "rank": 10,
+          "group": "DevOpsAutomationAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_28156",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_25",
+      "A_only": [
+        {
+          "id": "Msg_20688",
+          "rank": 8,
+          "group": "DevOpsAutomationAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_20307",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "multi_hop",
+      "question_id": "multi_hop_30",
+      "A_only": [
+        {
+          "id": "Msg_29777",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_20580",
+          "rank": 8,
+          "group": "EmergencyResponseAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "temporal",
+      "question_id": "temporal_27",
+      "A_only": [
+        {
+          "id": "Msg_23731",
+          "rank": 10,
+          "group": "CodeReviewAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_21801",
+          "rank": 10,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "term_ambiguity",
+      "question_id": "term_ambiguity_39",
+      "A_only": [
+        {
+          "id": "Msg_16284",
+          "rank": 7,
+          "group": "CodeReviewAgent",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_12208",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_29935",
+          "rank": 8,
+          "group": "EmergencyResponseAgent",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_651",
+          "rank": 10,
+          "group": "EmergencyResponseAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "term_ambiguity",
+      "question_id": "term_ambiguity_26",
+      "A_only": [
+        {
+          "id": "Msg_2204",
+          "rank": 10,
+          "group": "NotificationAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_12944",
+          "rank": 10,
+          "group": "EmergencyResponseAgent",
+          "direct_support": false
+        }
+      ]
+    },
+    {
+      "domain": "Technology",
+      "question_type": "user_implicit",
+      "question_id": "user_implicit_8",
+      "A_only": [
+        {
+          "id": "Msg_9904",
+          "rank": 8,
+          "group": "EmergencyResponseAgent",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_18444",
+          "rank": 9,
+          "group": "CodeReviewAgent",
+          "direct_support": false
+        }
+      ],
+      "B_only": [
+        {
+          "id": "Msg_5204",
+          "rank": 8,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        },
+        {
+          "id": "Msg_9932",
+          "rank": 9,
+          "group": "MonitoringAgent",
+          "direct_support": false
+        }
+      ]
+    }
+  ]
+}

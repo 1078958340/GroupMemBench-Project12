@@ -1,0 +1,20 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Finance/dev/hybrid_evidence_pool: 14 questions
+{
+  "hybrid_evidence_pool": {
+    "total": 14,
+    "mean_retrieval_seconds": 0.48576151357143055,
+    "mean_query_embedding_seconds": 0.03412367871416271
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_event_pool_temporal_20261203_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Technology/dev/hybrid_evidence_pool: 11 questions
+{
+  "hybrid_evidence_pool": {
+    "total": 11,
+    "mean_retrieval_seconds": 0.4462164422725023,
+    "mean_query_embedding_seconds": 0.039852238544964086
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_event_pool_temporal_20261203_v1/Technology

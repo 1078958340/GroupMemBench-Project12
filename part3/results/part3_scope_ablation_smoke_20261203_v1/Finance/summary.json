@@ -1,0 +1,166 @@
+{
+  "split": "dev",
+  "domain": "Finance",
+  "local_judge": false,
+  "cells": [
+    {
+      "method": "hybrid_scope_budget_topic",
+      "qtype": "knowledge_update",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_budget_topic",
+      "qtype": "multi_hop",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_budget_topic",
+      "qtype": "temporal",
+      "total": 2
+    },
+    {
+      "method": "hybrid_scope_budget_topic",
+      "qtype": "term_ambiguity",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_budget_topic",
+      "qtype": "user_implicit",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_tail57",
+      "qtype": "knowledge_update",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_tail57",
+      "qtype": "multi_hop",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_tail57",
+      "qtype": "temporal",
+      "total": 2
+    },
+    {
+      "method": "hybrid_scope_tail57",
+      "qtype": "term_ambiguity",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_tail57",
+      "qtype": "user_implicit",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_first",
+      "qtype": "knowledge_update",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_first",
+      "qtype": "multi_hop",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_first",
+      "qtype": "temporal",
+      "total": 2
+    },
+    {
+      "method": "hybrid_scope_first",
+      "qtype": "term_ambiguity",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_first",
+      "qtype": "user_implicit",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_relation",
+      "qtype": "knowledge_update",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_relation",
+      "qtype": "multi_hop",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_relation",
+      "qtype": "temporal",
+      "total": 2
+    },
+    {
+      "method": "hybrid_scope_relation",
+      "qtype": "term_ambiguity",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_relation",
+      "qtype": "user_implicit",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_deduplicate",
+      "qtype": "knowledge_update",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_deduplicate",
+      "qtype": "multi_hop",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_deduplicate",
+      "qtype": "temporal",
+      "total": 2
+    },
+    {
+      "method": "hybrid_scope_deduplicate",
+      "qtype": "term_ambiguity",
+      "total": 1
+    },
+    {
+      "method": "hybrid_scope_deduplicate",
+      "qtype": "user_implicit",
+      "total": 1
+    }
+  ],
+  "overall": {
+    "hybrid_scope_budget_topic": {
+      "total": 6,
+      "mean_retrieval_seconds": 0.44291164650045783,
+      "mean_query_embedding_seconds": 0.0629054381667326
+    },
+    "hybrid_scope_tail57": {
+      "total": 6,
+      "mean_retrieval_seconds": 0.0010900336674239952,
+      "mean_query_embedding_seconds": 0.0629054381667326
+    },
+    "hybrid_scope_first": {
+      "total": 6,
+      "mean_retrieval_seconds": 0.0003830734998094461,
+      "mean_query_embedding_seconds": 0.0629054381667326
+    },
+    "hybrid_scope_relation": {
+      "total": 6,
+      "mean_retrieval_seconds": 0.013179295332520269,
+      "mean_query_embedding_seconds": 0.0629054381667326
+    },
+    "hybrid_scope_deduplicate": {
+      "total": 6,
+      "mean_retrieval_seconds": 0.026273160500447073,
+      "mean_query_embedding_seconds": 0.0629054381667326
+    }
+  },
+  "e5_cache_id": "de1fc5fda60cecba8862",
+  "reply_graph": {
+    "reply_edges": 23236
+  },
+  "setup_seconds": 6.480807857999025,
+  "wall_seconds": 9.78145025699996,
+  "peak_cuda_allocated_bytes": 450058752
+}

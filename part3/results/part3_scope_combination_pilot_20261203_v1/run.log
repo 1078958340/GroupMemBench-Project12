@@ -1,0 +1,260 @@
+Reusing verified E5 cache de1fc5fda60cecba8862
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.01s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.02s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.02s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.07it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.42it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.20it/s]
+Replayed 68 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_extensions_pilot_20261203_v1/Finance
+Replayed 46 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Finance
+Finance/dev/hybrid_scope_query: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/hybrid_scope_budget: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/hybrid_scope_budget_topic: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Finance/dev/repair_update_scope: 24 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/24 answered and judged
+  24/24 answered and judged
+{
+  "hybrid_scope_query": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.26584971100004395,
+    "mean_query_embedding_seconds": 0.023054722499978197,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45378,
+      "generated_tokens": 3760,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3843,
+      "generated_tokens": 2317,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_budget": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00018464537502419867,
+    "mean_query_embedding_seconds": 0.023054722499978197,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45416,
+      "generated_tokens": 3746,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3843,
+      "generated_tokens": 2317,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_budget_topic": {
+    "total": 24,
+    "correct": 13,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.044814897249978,
+    "mean_query_embedding_seconds": 0.023054722499978197,
+    "accuracy": 0.5416666666666666,
+    "answer": {
+      "input_tokens": 45346,
+      "generated_tokens": 3753,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3842,
+      "generated_tokens": 2329,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_update_scope": {
+    "total": 24,
+    "correct": 14,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0002888082083624492,
+    "mean_query_embedding_seconds": 0.023054722499978197,
+    "accuracy": 0.5833333333333334,
+    "answer": {
+      "input_tokens": 45462,
+      "generated_tokens": 3717,
+      "total_seconds": 6.1955196760000035,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3835,
+      "generated_tokens": 2345,
+      "total_seconds": 5.413270614000339,
+      "length_stops": 0,
+      "exact_prompt_reuses": 23,
+      "calls_with_token_counts": 24
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_combination_pilot_20261203_v1/Finance
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.29it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.28it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.29it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.40it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.87it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.58it/s]
+Replayed 72 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_extensions_pilot_20261203_v1/Technology
+Replayed 66 exact prompts from /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_dev_v2/Technology
+Technology/dev/hybrid_scope_query: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/hybrid_scope_budget: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/hybrid_scope_budget_topic: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+Technology/dev/repair_update_scope: 24 questions
+  16/24 answered and judged
+  24/24 answered and judged
+{
+  "hybrid_scope_query": {
+    "total": 24,
+    "correct": 8,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.263767994708284,
+    "mean_query_embedding_seconds": 0.01842271862500411,
+    "accuracy": 0.3333333333333333,
+    "answer": {
+      "input_tokens": 44256,
+      "generated_tokens": 3700,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3807,
+      "generated_tokens": 2288,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_budget": {
+    "total": 24,
+    "correct": 9,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.0002243361249914718,
+    "mean_query_embedding_seconds": 0.01842271862500411,
+    "accuracy": 0.375,
+    "answer": {
+      "input_tokens": 44283,
+      "generated_tokens": 3610,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3895,
+      "generated_tokens": 2295,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "hybrid_scope_budget_topic": {
+    "total": 24,
+    "correct": 10,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.09461031308340277,
+    "mean_query_embedding_seconds": 0.01842271862500411,
+    "accuracy": 0.4166666666666667,
+    "answer": {
+      "input_tokens": 44124,
+      "generated_tokens": 3787,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3817,
+      "generated_tokens": 2253,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  },
+  "repair_update_scope": {
+    "total": 24,
+    "correct": 10,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.00027098387501685767,
+    "mean_query_embedding_seconds": 0.01842271862500411,
+    "accuracy": 0.4166666666666667,
+    "answer": {
+      "input_tokens": 44124,
+      "generated_tokens": 3787,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    },
+    "judge": {
+      "input_tokens": 3817,
+      "generated_tokens": 2253,
+      "total_seconds": 0.0,
+      "length_stops": 0,
+      "exact_prompt_reuses": 24,
+      "calls_with_token_counts": 24
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_scope_combination_pilot_20261203_v1/Technology
+| Cohort | Method | Correct | Wrong → correct | Correct → wrong | Evidence changed |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Stratified | hybrid_scope_query | 19/36 | 0 | 0 | 0 |
+| Stratified | hybrid_scope_budget | 20/36 | 1 | 0 | 2 |
+| Stratified | hybrid_scope_budget_topic | 21/36 | 2 | 0 | 4 |
+| Stratified | repair_update_scope | 21/36 | 2 | 0 | 4 |
+| Diagnostic | hybrid_scope_query | 2/12 | 0 | 0 | 0 |
+| Diagnostic | hybrid_scope_budget | 2/12 | 0 | 0 | 1 |
+| Diagnostic | hybrid_scope_budget_topic | 2/12 | 0 | 0 | 4 |
+| Diagnostic | repair_update_scope | 3/12 | 1 | 0 | 5 |
+| Pilot total | hybrid_scope_query | 21/48 | 0 | 0 | 0 |
+| Pilot total | hybrid_scope_budget | 22/48 | 1 | 0 | 3 |
+| Pilot total | hybrid_scope_budget_topic | 23/48 | 2 | 0 | 8 |
+| Pilot total | repair_update_scope | 24/48 | 3 | 0 | 9 |
+
+| Domain | Question | Method | Support ID and top-10 rank | Verdict |
+| --- | --- | --- | --- | --- |
+| Finance | knowledge_update_14 | hybrid_scope_query | — | Incorrect |
+| Finance | knowledge_update_14 | hybrid_scope_budget | — | Incorrect |
+| Finance | knowledge_update_14 | hybrid_scope_budget_topic | — | Incorrect |
+| Finance | knowledge_update_14 | repair_update_scope | Msg_2649 #1 | Correct |
+| Technology | term_ambiguity_19 | hybrid_scope_query | — | Incorrect |
+| Technology | term_ambiguity_19 | hybrid_scope_budget | — | Incorrect |
+| Technology | term_ambiguity_19 | hybrid_scope_budget_topic | — | Incorrect |
+| Technology | term_ambiguity_19 | repair_update_scope | — | Incorrect |
+| Technology | user_implicit_8 | hybrid_scope_query | Msg_5288 #10 | Incorrect |
+| Technology | user_implicit_8 | hybrid_scope_budget | Msg_5288 #9 | Correct |
+| Technology | user_implicit_8 | hybrid_scope_budget_topic | Msg_5288 #9 | Correct |
+| Technology | user_implicit_8 | repair_update_scope | Msg_5288 #9 | Correct |

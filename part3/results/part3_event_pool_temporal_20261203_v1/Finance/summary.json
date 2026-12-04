@@ -1,0 +1,26 @@
+{
+  "split": "dev",
+  "domain": "Finance",
+  "local_judge": false,
+  "cells": [
+    {
+      "method": "hybrid_evidence_pool",
+      "qtype": "temporal",
+      "total": 14
+    }
+  ],
+  "overall": {
+    "hybrid_evidence_pool": {
+      "total": 14,
+      "mean_retrieval_seconds": 0.48576151357143055,
+      "mean_query_embedding_seconds": 0.03412367871416271
+    }
+  },
+  "e5_cache_id": "de1fc5fda60cecba8862",
+  "reply_graph": {
+    "reply_edges": 23236
+  },
+  "setup_seconds": 6.408583997999813,
+  "wall_seconds": 13.698451100999591,
+  "peak_cuda_allocated_bytes": 450227712
+}

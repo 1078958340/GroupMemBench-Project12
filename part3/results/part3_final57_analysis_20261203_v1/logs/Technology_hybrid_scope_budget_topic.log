@@ -1,0 +1,39 @@
+Reusing verified E5 cache f7ce9eeaa977feba2dc6
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.17it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.18it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.17it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.25it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.66it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.42it/s]
+Technology/analysis/hybrid_scope_budget_topic: 128 questions
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  16/128 answered and judged
+  32/128 answered and judged
+  48/128 answered and judged
+  64/128 answered and judged
+  80/128 answered and judged
+  96/128 answered and judged
+  112/128 answered and judged
+  128/128 answered and judged
+{
+  "hybrid_scope_budget_topic": {
+    "total": 128,
+    "correct": 49,
+    "unclear": 0,
+    "mean_retrieval_seconds": 0.453376185218616,
+    "mean_query_embedding_seconds": 0.013101710023846636,
+    "accuracy": 0.3828125,
+    "answer": {
+      "input_tokens": 238855,
+      "generated_tokens": 22193,
+      "total_seconds": 375.5915705050029,
+      "length_stops": 0,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 128
+    },
+    "judge": {
+      "input_tokens": 20804,
+      "generated_tokens": 12837,
+      "total_seconds": 87.00252766000267,
+      "length_stops": 0,
+      "exact_prompt_reuses": 0,
+      "calls_with_token_counts": 128
+    }
+  }
+}
+Results: /home/user/projects/GroupMemBench-main/results/nlp12/part3_final57_analysis_20261203_v1/.work.q5atC9L2/results/nlp12/hybrid_scope_budget_topic/Technology

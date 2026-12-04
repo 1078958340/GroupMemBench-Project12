@@ -1,0 +1,30 @@
+{
+  "frozen_at": "2026-12-01T19:01:59+08:00",
+  "selection_split": "dev",
+  "development_run_id": "part3_dev_20261201_v1",
+  "development_summary_sha256": {
+    "Finance": "13ce259a5b7ec1449870579b6186f5edc2d8ae5750b83b9d5c42f00398681263",
+    "Technology": "9d5043def80c2a71bd4620b10489637956d002e613ba65e854e5691096b02a39"
+  },
+  "frozen_config_sha256": "a1cb0d9f57ebeeed3482bd89598b442384417940fe7398ea4adafc057fad2829",
+  "split_manifest_sha256": "473cde81d4f27757bab28e33f7236755c20a94d9c90030a0d406dc270c2b5dfd",
+  "source_sha256": {
+    "nlp12_part3/__init__.py": "54445a78ff0a85619cc30897930dda8641170dc62d7af5f8ad23e92d91d90686",
+    "nlp12_part3/batch_qa.py": "168259ad3674dc1dcd3d5f93aed284063d70fbe0bd68c116df3957bff28160dc",
+    "nlp12_part3/retrieval.py": "6331f27d5feef7382e9d88553a72263b87c60a3703439dc4b07b9ecef4588f16",
+    "nlp12_part3/run.py": "82ea9d83258a8b08cfab70cd546d2826f209c7a1974351dc565158e6903b843d",
+    "nlp12_part3/runtime.py": "b3e106ad40654a8959ddc1fb57c9ef5c6b3e032a094acf642712c965aa9b0c42",
+    "nlp12_local/__init__.py": "4c5dc90c6fb3a57e08420f26ee23b37ffb414211761c7d3280f8b2a0cfb39626",
+    "nlp12_local/local_models.py": "304f8b0146785f6380dccaf8037706213f81f652e8d3124a5991695f5e5cc65e",
+    "nlp12_local/prepare_splits.py": "aeea618cecbf3f5e0362d54c1aad0b320c73a7904a3a4e18d6d4fad9af3bcc3e",
+    "nlp12_local/run_baselines.py": "16161061375d2c695f2bce07df88e4f71241150116c3a77a9017bfed5f4958b9"
+  },
+  "qa_batch_size": 16,
+  "top_k": 10,
+  "test_run_id": "part3_test_20261201_v1",
+  "test_methods": [
+    "bm25",
+    "dense",
+    "reply_set"
+  ]
+}
