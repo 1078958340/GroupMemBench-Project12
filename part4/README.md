@@ -2,10 +2,23 @@
 
 | Deliverable | Contents |
 | --- | --- |
-| [Research report](output/pdf/Project12_Report.pdf) | Six pages on the research question, baseline reproduction, failure taxonomy, retrieval method, experiments, efficiency, limitations and conclusions |
-| [Poster](output/pdf/Project12_Poster.pdf) | A1 landscape summary with an accuracy chart, development ablations and paired evidence cases |
+| [Research report](output/pdf/Project12_Report.pdf) | Six-page paper in the AIAA 4051 NeurIPS-style template, with baseline reproduction, failure taxonomy, method, experiments, resource costs and limitations |
+| [Print poster](output/pdf/Project12_Poster.pdf) | 54 × 82 cm portrait poster with the method, matched accuracies, ablations, two reviewed cases and resource costs |
 | [Recorded trajectories](TRAJECTORIES.md) | Ten ranks per method, original message excerpts, model answers and judge outputs for analysis and formal test examples |
-| [Report source](report_source.md) and [builder](build_documents.py) | Editable narrative and figures generated from the submitted run summaries |
+| [Report source](report_source.tex), [poster source](poster.py) and [builder](build_documents.py) | Editable paper and poster, with tables and plots generated from the archived records |
+
+The poster PDF is the finished print size. Print it at 100% scale and trim the sheet to 54 × 82 cm if needed. It fits both classroom boards. The 56 × 86 cm board leaves 2 cm of total width and 4 cm of total height for positioning.
+
+## Ten-minute poster presentation
+
+| Time | What to cover |
+| --- | --- |
+| 0–1 min | Use the two same-named phases to explain why content matches can retrieve the wrong memory. State the research question and the ten-message budget. |
+| 1–3 min | Introduce GroupMemBench, BM25 and Dense E5. Explain how the baseline review motivated explicit speaker, group and phase matching. |
+| 3–5 min | Point to ranks 1–5 and the tail on the poster. Explain scope scoring, the focal topic check and the metadata fallback. |
+| 5–7 min | Read the accuracy chart from analysis to formal test. Explain the development ablations and the additional retrieval cost at a similar answer-input length. |
+| 7–9 min | Trace the rank-10 recovery and the rank-2 failure. Point out where the supporting message ranked and how the model used it. |
+| 9–10 min | Summarize the mixed result and explain how to open the archived evidence, answers and judgments. |
 
 ## Demo
 
@@ -25,7 +38,7 @@ For a code walkthrough, start with `prepare()` and `scope_additions()` in the fr
 
 ## Rebuild the PDFs
 
-Install ReportLab and run the builder from the repository root. It reads the tables and resource data from the committed archives.
+Install Python 3.10+, ReportLab and [Tectonic](https://tectonic-typesetting.github.io/), with Tectonic on `PATH`. Copy `neurips_2026_for_aiaa4051.sty` from the course's `AIAA_4051_report.zip` template to `docs/course/`, or pass its path with `--course-style`. The PDFs are ready to use. The builder reads the tables and resource data from the committed archives.
 
 ```bash
 python -m pip install reportlab
