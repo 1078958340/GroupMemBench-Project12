@@ -2,13 +2,15 @@
 
 Speaker- and group-aware memory retrieval for multi-party conversations. This project reproduces BM25 and E5 Dense on GroupMemBench, audits speaker and channel errors, and evaluates a scope-and-topic reranker at a fixed ten-message budget.
 
+**Authors** · HUhaoxiang and Liaojiamin
+
 **Start with the [six-page report](part4/output/pdf/Project12_Report.pdf), [poster](part4/output/pdf/Project12_Poster.pdf), or [three-minute demo](part4/README.md#demo).**
 
 | Part | Contents | Main entry |
 | --- | --- | --- |
 | 1 · Reproduction | Two content baselines, six question categories and all 768 original answer/judge records | [Part 1](part1/README.md) |
 | 2 · Error analysis | One review per saved prediction, seven primary failure categories and source-message examples | [Part 2](part2/README.md) |
-| 3 · Retrieval | Frozen scope + topic method, development route, held-out analysis, formal test and supplementary comparison | [Part 3](part3/README.md) |
+| 3 · Retrieval | Frozen scope + topic method, development experiments, matched analysis, formal test and supplementary comparison | [Part 3](part3/README.md) |
 | 4 · Report and demo | Course-style report, 116 × 86 cm landscape poster, PDF sources and runnable trajectory replay | [Part 4](part4/README.md) |
 
 ## Main results

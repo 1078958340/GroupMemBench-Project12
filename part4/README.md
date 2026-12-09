@@ -38,7 +38,7 @@ For a code walkthrough, start with `prepare()` and `scope_additions()` in the fr
 
 ## Rebuild the PDFs
 
-Install Python 3.10+, ReportLab and [Tectonic](https://tectonic-typesetting.github.io/), with Tectonic on `PATH`. Copy `neurips_2026_for_aiaa4051.sty` from the course's `AIAA_4051_report.zip` template to `docs/course/`, or pass its path with `--course-style`. The PDFs are ready to use. The builder reads the tables and resource data from the committed archives.
+Install Python 3.10+, ReportLab and [Tectonic](https://tectonic-typesetting.github.io/), with Tectonic on `PATH`. The [bundled LaTeX style](report_style/neurips_2026_for_aiaa4051.sty) comes from the course's `AIAA_4051_report.zip` and retains the original NeurIPS style credits. The builder reads the tables and resource data from the committed archives. To use a different copy of the style, pass its path with `--course-style`.
 
 ```bash
 python -m pip install reportlab

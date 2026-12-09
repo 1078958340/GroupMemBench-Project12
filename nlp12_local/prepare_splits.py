@@ -62,10 +62,12 @@ def prepare(root=ROOT, seed=42):
             for split, subset in buckets.items():
                 path = out_root / split / domain / f"{qtype}.jsonl"
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in subset), encoding="utf-8")
-                files[str(path.relative_to(out_root))] = {"count": len(subset), "sha256": sha256(path)}
+                path.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in subset),
+                                encoding="utf-8", newline="\n")
+                files[path.relative_to(out_root).as_posix()] = {"count": len(subset), "sha256": sha256(path)}
     manifest = {"config": config, "files": files}
-    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+                             encoding="utf-8", newline="\n")
     print("Frozen question splits created; conversation histories stay complete.")
     return manifest
 

@@ -16,8 +16,8 @@ POSTER_NAME = "Project12_Poster.pdf"
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--course-style", type=Path, default=ROOT / "docs/course" / COURSE_STYLE,
-                        help=f"path to {COURSE_STYLE} from the course report template")
+    parser.add_argument("--course-style", type=Path, default=ROOT / "part4/report_style" / COURSE_STYLE,
+                        help=f"override the bundled course style ({COURSE_STYLE})")
     args = parser.parse_args()
     if not args.course_style.is_file():
         parser.error(f"Course style not found at {args.course_style}. Pass its path with --course-style.")

@@ -11,6 +11,19 @@ python -B -m part4.demo --split test
 
 Each Part's README links to its results. Part 3 formal run directories contain the per-method `arms/`, raw logs, verified score summaries and the frozen protocol. Inputs shared by the methods are in `data/`, `questions/` and `splits/nlp12_v1/`.
 
+To check archived comparisons on a CPU, install the three packages needed by the tests and the upstream loader. The commands below check the original messages, the frozen settings and the question-level comparisons. They regenerate summary tables from saved judgments.
+
+```bash
+python -m pip install numpy==2.2.6 openai==3.60.0 tqdm==4.70.0
+python -B -m unittest discover -s nlp12_local/tests
+python -B -m unittest discover -s nlp12_part3/tests
+python -B -m part3.summarize_final_analysis part3/results/part3_final57_analysis_20261203_v1
+python -B -m part3.summarize_final_analysis part3/results/part3_final57_test_20261204_v1 --split test
+python -B -m part4.summarize_archived52 part3/results/part3_posthoc_scope52_test_20261204_v1 part3/results/part3_final57_test_20261204_v1
+```
+
+The [Part 4 build instructions](../part4/README.md#rebuild-the-pdfs) regenerate the report and poster from the repository's records and bundled course style.
+
 ## Linux GPU environment
 
 The submitted runs use Python 3.11.18, RTX A6000, PyTorch 2.9.1 with CUDA 12.8 and the versions in [requirements.txt](../requirements.txt). Create the environment from the repository root.
@@ -49,12 +62,10 @@ for role, (repo, revision) in pins.items():
 PY
 ```
 
-Run package checks in the GPU environment. These unit tests do not require model weights.
+Verify the frozen snapshot from the repository root.
 
 ```bash
 (cd part3/frozen/hybrid_scope_budget_topic_v57 && sha256sum -c SHA256SUMS)
-python -B -m unittest discover -s nlp12_local/tests
-python -B -m unittest discover -s nlp12_part3/tests
 ```
 
 ## Rerun the frozen comparisons
