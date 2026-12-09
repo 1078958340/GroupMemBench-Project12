@@ -305,12 +305,15 @@ def render_poster(path, analysis, test, dev, failures, audit, support):
     failed = reviewed - failures["C"]
     main = (
         [
-            section(col, "The retrieval problem", PLUM),
-            paragraph("Two groups can both say “Integration Testing.” How do we find the message that answers "
-                      "the question in the right group?"),
-            paragraph("**GroupMemBench** supplies 60,000 messages across Finance and Technology and six question types."),
+            section(col, "Abstract & Contributions", PLUM),
+            paragraph("Teams reuse phase names across projects. We use scope and topic to find supporting evidence "
+                      "within a ten-message budget."),
+            paragraph(f"**Contributions.** We reproduce BM25 and Dense E5, review {reviewed} answers, and compare "
+                      "retrieved evidence, answer accuracy and cost.", NOTE),
+            section(col, "Benchmark and baselines", PLUM),
+            paragraph("**GroupMemBench** · 60,000 messages in Finance and Technology", NOTE),
             split_cards(col, dev[METHODS[-1]][1], analysis_total, test_total),
-            paragraph("**BM25** ranks by words in the message. **Dense E5** ranks by meaning. Both attach speaker, "
+            paragraph("Six question types. **BM25** ranks by words. **Dense E5** ranks by meaning. Both attach speaker, "
                       "channel and phase after ranking.", NOTE),
             section(col, "What the baselines missed", PLUM),
             paragraph(f"Of {reviewed} reviewed baseline answers, {failed} failed. **{failures['W']} involved "
