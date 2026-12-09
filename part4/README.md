@@ -3,7 +3,7 @@
 | Deliverable | Contents |
 | --- | --- |
 | [Research report](output/pdf/Project12_Report.pdf) | Six-page paper in the AIAA 4051 NeurIPS-style template, with message-level error analysis, method, matched results, efficiency choices and case review |
-| [Print poster](output/pdf/Project12_Poster.pdf) | 56 × 86 cm portrait poster organized into project overview, retrieval method, experimental results, and evidence and cost |
+| [Print poster](output/pdf/Project12_Poster.pdf) | 56 × 86 cm portrait poster with the selection pipeline, development ablations, six-type results, evidence and cost, and two case replays |
 | [Recorded trajectories](TRAJECTORIES.md) | Ten ranks per method, original message excerpts, model answers and judge outputs for analysis and formal test examples |
 | [Report source](report_source.tex), [poster source](poster.py) and [builder](build_documents.py) | Editable paper and poster, with tables and plots generated from the archived records |
 
@@ -15,8 +15,8 @@ Print the poster at 100% scale and trim to the 56 × 86 cm portrait page size fo
 | --- | --- |
 | 0–1 min | Use the two same-named phases to explain why content matches can retrieve the wrong memory. State the research question and the ten-message budget. |
 | 1–3 min | Use the project overview to introduce GroupMemBench and the three splits. Point to the baseline error chart and the reply example that motivated speaker-aware selection. |
-| 3–5 min | Use the rank diagram and the three-step flow to explain the anchors, scope score, focal topic check and fallback. Point out 52 and 57 on the development plot. |
-| 5–7 min | Read the matched bars from analysis to formal test. Open the evidence table to explain the support subset and the cost table to explain the retrieval trade-off. |
+| 3–5 min | Use the rank diagram and the three-step flow to explain the anchors, scope score, focal topic check and fallback. Show where the event-focused query helped temporal questions and why the overall development result favored v57. |
+| 5–7 min | Compare the overall bars, then use the six-type table to trace the analysis gains. Use the evidence and cost tables to explain the support subset and the latency trade-off. |
 | 7–9 min | Ask the audience which message they would put at rank 10. Open the first replay and reveal the original answer. Then trace the failure with support still at rank 2. |
 | 9–10 min | Summarize the paired outcomes and take questions. Use the archived ranks and judgments to answer a question about an individual result. |
 
