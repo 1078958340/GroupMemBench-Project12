@@ -25,26 +25,28 @@
 \maketitle
 
 \begin{abstract}
-Multi-party memory retrieval must recover a statement and the conversational scope in which it applies. We reproduce BM25 and dense retrieval on two GroupMemBench domains and review \ReviewedTotal{} baseline answers. Our selector preserves the first five BM25 messages and uses speaker, group, phase and topic to replace up to three tail messages. With fixed generation, judging and a ten-message budget, the analysis results are \AnalysisResult. The formal test results are \TestResult. A top-ten evidence audit traces one answer recovery and one loss. We measure retrieval latency, input tokens and GPU memory to characterize the cost of the analysis gain.
+Different work groups reuse the same terms for different decisions. A group-chat assistant needs evidence from the right conversation about the right task. We reproduce BM25 and dense retrieval on two GroupMemBench domains and review \ReviewedTotal{} baseline answers. Our selector keeps the first five BM25 messages and uses speaker, group, phase and topic to fill up to three tail slots. Under a shared ten-message protocol, the analysis scores are \AnalysisResult. The formal test scores are \TestResult. Message-level review traces an answer recovered by a new message and an error with the correct evidence still present. The analysis gain adds about 107\,ms of retrieval per question at similar answer-input length.
 \end{abstract}
 
 \section{Introduction}
-Two projects can name a phase \emph{Integration Testing} while discussing unrelated procedures, and one participant can discuss several blockers within that phase. A lexical or semantic match may retrieve a plausible statement from the wrong conversation or about the wrong task. We ask whether speaker, group and phase information improves retrieval at a fixed message budget.
+In the Technology history, NotificationAgent and CodeReviewAgent both use \emph{Integration Testing} as a phase name. A question about preserving the failure signal needs CodeReviewAgent's testing procedure. A progress update from NotificationAgent shares the phase name and much of the vocabulary. This is the retrieval problem we study. Can speaker, group and phase cues help an assistant find the evidence for the particular question with ten messages?
 
-Baseline errors motivate a selector that protects high-ranked lexical evidence and fills gaps with messages from a recognized scope. We evaluate judged answer accuracy, verified support in the top ten and computational cost. The frozen method improves analysis accuracy but finishes two answers behind BM25 on the 43-question formal test.
+We first reproduce two content-based baselines and trace their errors to original messages. Those traces motivate preserving strong lexical matches and using scope and topic to fill gaps in the evidence. We then compare judged answer accuracy, support in the top ten and retrieval cost on the same questions.
 
 \section{Related work}
-\citet{groupmembench} introduce GroupMemBench to test speaker-grounded knowledge, updates and ambiguous terms in multi-channel histories. EverMemBench addresses related long-horizon challenges with interleaved topics and evolving decisions \citep{evermembench}. We use GroupMemBench as the experimental benchmark.
+\citet{groupmembench} introduce GroupMemBench to test speaker-grounded knowledge, updates and ambiguous terms in multi-channel histories. EverMemBench studies related challenges over long conversations with interleaved topics and evolving decisions \citep{evermembench}. We use GroupMemBench to study evidence selection within those histories.
 
-BM25 uses lexical matching with term-frequency saturation and length normalization \citep{bm25}. E5 compares query and passage embeddings \citep{e5}. Our selector uses reciprocal rank fusion \citep{rrf} to compare additions from a recognized scope while retaining the first five lexical matches.
+BM25 uses term-frequency saturation and length normalization \citep{bm25}. E5 retrieves semantically similar messages using query and passage embeddings \citep{e5}. Reciprocal rank fusion combines ranked lists on a common scale \citep{rrf}. We use fusion to rank additions within a recognized conversational scope and retain the strongest lexical matches as anchors.
 
-The generator and judge use independent calls to the same local Qwen3-8B checkpoint \citep{qwen3}. We inspect evidence, answers and references for key paired changes because model judges can make systematic errors \citep{judge}.
+We use independent calls to the same local Qwen3-8B checkpoint for generation and judging \citep{qwen3}. Model-judge research motivates auditing answers and references against the original evidence \citep{judge}.
+
+\clearpage
 
 \section{Baseline reproduction and error analysis}
 \subsection{Data and reproduction}
-Finance and Technology supply solvability-filtered questions and synthetic multi-channel histories. A seed-42 manifest stratifies questions by domain and type into disjoint development (128), analysis (256) and formal test (43) sets. Each split searches the corresponding full domain history.
+Finance and Technology each contain 30,000 synthetic chat messages. We stratify the solvability-filtered questions by domain and type with seed~42, obtaining 128 development, 256 analysis and 43 formal test questions. The splits partition questions and share the full chat history within each domain.
 
-BM25 uses the upstream tokenizer over message bodies. The dense arm uses E5-base-v2 with query and passage prefixes, masked mean pooling, L2 normalization and cosine similarity. Both attach author, role, channel, phase, timestamp and reply metadata after ranking. We reuse upstream loading, formatting, prompting and judge parsing. We implement local Qwen/E5 adapters to replace hosted checkpoints, the split manifest, evidence traces and the selector.
+BM25 indexes message bodies with the upstream tokenizer. Dense uses E5-base-v2 with query and passage prefixes, masked mean pooling, L2 normalization and cosine similarity. Both attach speaker, channel, phase, time and reply metadata after ranking. We retain upstream formatting, prompts and judgment parsing and implement local model adapters, the split manifest and per-question evidence traces.
 
 \begin{table}[htbp]
   \centering
@@ -62,10 +64,10 @@ BM25 uses the upstream tokenizer over message bodies. The dense arm uses E5-base
   \end{tabular*}
 \end{table}
 
-BM25 answered more questions correctly in both splits (Table~\ref{tab:baselines}). Section~\ref{sec:experiments} compares rerun baselines under the shared batch protocol.
+BM25 leads overall in both reproduction splits, and Dense leads on analysis term ambiguity. We rerun both baselines with the shared batch protocol in Section~\ref{sec:experiments}.
 
 \subsection{Manual review}
-A single reviewer compared \ReviewedTotal{} Part~1 answers against their questions, references and messages. Equivalent answers preserving all required facts and conditions earned credit. The reviewer marked \ReviewCorrect{} answers correct and assigned one primary label per failure, as in Table~\ref{tab:errors}.
+A reviewer checked \ReviewedTotal{} answers against their questions, references and messages. A response earned credit by preserving the required facts and conditions. The review awards credit to \ReviewCorrect{} answers and assigns one primary label to each of the \ReviewFailed{} failures (Table~\ref{tab:errors}).
 
 \begin{table}[htbp]
   \centering
@@ -81,14 +83,18 @@ A single reviewer compared \ReviewedTotal{} Part~1 answers against their questio
   \end{tabular*}
 \end{table}
 
-\textbf{Speaker and reply scope.}
-For Technology \texttt{user\_implicit\_27}, Dense ranked User\_7's reply first and omitted User\_9's parent message \texttt{Msg\_224}. Its answer gave a partly wrong coordination list. BM25 ranked the target user's own statement first.
+\textbf{Wrong speaker.}
+Technology \texttt{user\_implicit\_27} asks whom User\_9 coordinates with. Dense ranks User\_7's reply (\texttt{Msg\_513}) first and misses User\_9's own list in \texttt{Msg\_224}. BM25 ranks the list first. This case motivates keeping exact matches and using speaker identity to fill gaps.
 
-\textbf{Versions and timestamps.}
-For Finance \texttt{knowledge\_update\_14}, the revision in \texttt{Msg\_2649} supplies a queue tolerance and revalidation rule omitted by the earlier SLA message. For \texttt{temporal\_21}, the model failed to resolve \emph{today} even with the timestamped \texttt{Msg\_8383} at rank~1.
+\textbf{Outdated rule.}
+For Finance \texttt{knowledge\_update\_14}, Dense retrieves the old SLA at rank~6 (\texttt{Msg\_2363}) and misses its reply-chain revision (\texttt{Msg\_2649}). The answer drops the new queue-volume tolerance and the requirement to revalidate outside that range.
 
+\textbf{Evidence present, detail omitted.}
+For Finance \texttt{user\_implicit\_14}, Dense retrieves all four ESG reviewers in \texttt{Msg\_13505} at rank~10. The answer names three and leaves out Reporting. We therefore measure both evidence retrieval and answer accuracy.
+
+\clearpage
 \section{Scope-and-topic evidence selection}
-The frozen selector \texttt{hybrid\_scope\_budget\_topic} uses sender, group and phase during retrieval. Every selected message retains its body, speaker, group, phase, timestamp and reply link in the upstream format. Figure~\ref{fig:pipeline} shows the selection steps.
+The selector \texttt{hybrid\_scope\_budget\_topic} starts with BM25's ten messages and checks whether they cover the question's conversational scope and topic. It keeps each selected message in the upstream format, with its body and original metadata. Figure~\ref{fig:pipeline} shows the selection steps.
 
 \begin{figure}[htbp]
   \centering
@@ -102,15 +108,13 @@ The frozen selector \texttt{hybrid\_scope\_budget\_topic} uses sender, group and
 \end{figure}
 
 \subsection{Scope and topic}
-We recognize explicitly named channels, the longest matching phase of at least two words, and explicit user IDs. If the question is in the first person, we also use the asking user from the benchmark. For each corpus message \(i\), let \(g_i\), \(p_i\) and \(u_i\) indicate group, phase and speaker agreement. The scope score is
+We recognize named channels, the longest matching phase of at least two words, and explicit user IDs. For a first-person question we also use the benchmark's asking-user ID. For each corpus message \(i\), the group, phase and speaker match indicators are \(g_i\), \(p_i\) and \(u_i\). Their weighted sum gives
 \begin{equation}
   S_i = 0.24g_i + 0.23p_i + 0.17u_i .
 \end{equation}
-Candidate eligibility starts with messages attaining the highest positive \(S_i\). With no positive scope, the selector returns BM25's original ten.
+Candidates must attain the highest positive \(S_i\). For example, phase alone scores 0.23 and phase plus the named speaker scores 0.40. With no positive scope match, the selector returns BM25's original ten.
 
-For example, in a question about a named phase and speaker, a phase-only match scores 0.23. The same phase from the referenced speaker scores 0.40. The topic check is useful when two channels use the same phase name or the same speaker discusses multiple tasks.
-
-We remove matched phase and channel names when forming a focal query. Without a focal query, the topic check removes explicit user IDs. A topical match requires the strongest scope and a positive topic-query BM25 score in the top~64. If the topical candidates cannot fill the slots available to metadata alone, we fall back to the highest-scope set.
+The topic check distinguishes tasks inside a scope. We remove matched phase and channel names to form a focal query, or remove explicit user IDs from the question when no focal query is available. A message covers the topic if it matches the strongest scope and has a positive topic-query BM25 score in the top~64. When topical candidates are too scarce to fill the slots available to metadata alone, the selector uses the strongest-scope set.
 
 \subsection{Scoring and replacement budget}
 Let \(B_i\), \(D_i\) and \(L_i\) be the one-based corpus ranks for BM25, E5 and focal BM25. The selector uses \(A_i\) with a focal query and \(F_i+S_i\) otherwise.
@@ -119,13 +123,16 @@ Let \(B_i\), \(D_i\) and \(L_i\) be the one-based corpus ranks for BM25, E5 and 
   \qquad
   A_i = 0.65F_i + 0.35\frac{13}{12+L_i} + S_i .
 \end{equation}
-The target is three covered messages, including matches already in BM25's top ten. Starting from the bottom of ranks~6--10, the selector replaces up to three uncovered items. It appends the highest-scoring eligible new messages from the corpus, breaking ties by corpus order. The prefix preserves strong lexical evidence and the budget leaves room for cross-scope evidence.
+The target is three covered messages, counting existing matches. Starting at the bottom of ranks~6--10, the selector replaces uncovered items with up to three eligible new messages, in score order with ties broken by corpus order. Within the strongest scope, the lexical, semantic and focal ranks order the new messages. The protected prefix keeps strong lexical evidence and the replacement cap leaves room for evidence from elsewhere in the conversation.
 
-\clearpage
 \section{Experiments}
 \label{sec:experiments}
-\subsection{Development and matched evaluation}
-The first two rows of Table~\ref{tab:development} give matched development baselines. The frozen method scored \FrozenDev{} against \PriorDev{} for the earlier scope-query policy, with six gains and one loss. The gain persists outside the 48-question pilot, where correct answers increase from 31 to 34 out of 80. A reply-update prototype reached \ReplyDev{} and earned its additional gain on the Finance SLA diagnostic case. We kept the simpler scope-and-topic policy as the frozen method. Four independent follow-ups change only one retrieval component at a time. All score at or below the frozen development reference.
+\subsection{Shared protocol}
+We select the policy on development and carry it into the matched analysis and formal test. All arms prepend the asking-user ID to the search query when available. Each QA input contains ten distinct original messages. All arms use Qwen3-8B in BF16, greedy decoding, thinking disabled, seed~42 and batches of up to 16. Independent answer and judge calls use the upstream templates and caps of 512 and 256 new tokens. The reference answer enters the judge call. Accuracy counts positive parsed verdicts over all questions, pooled across domains. We pair results by question.
+
+\clearpage
+\subsection{Development decisions}
+The scope-and-topic policy reaches \FrozenDev{}, up from \PriorDev{} for the earlier scope-query policy, with six gains and one loss. Outside the 48-question pilot it improves from 31/80 to 34/80. A reply-update prototype reaches \ReplyDev{} by fixing the Finance SLA diagnostic case and ties at 34/80 outside the pilot. We freeze the simpler policy. Four independent follow-ups stay below the frozen reference (Table~\ref{tab:development}).
 
 \begin{table}[htbp]
   \centering
@@ -141,10 +148,9 @@ The first two rows of Table~\ref{tab:development} give matched development basel
   \end{tabular*}
 \end{table}
 
-Other development experiments tested a 0.10 group bonus, with 44/128 correct in both arms, and event-focused retrieval on 25 temporal questions. The latter improved verified support in the top ten from 18 to 21, but the relevance-replacement variant reached 53/128 overall. These results show why we measured downstream QA as well as topical or metadata agreement.
+A 0.10 group bonus produces 44/128 in both arms. Event-focused search raises top-ten support on temporal questions from 18/25 to 21/25, and relevance-based replacement increases temporal accuracy from 6/25 to 12/25. Overall that replacement policy goes from 57/128 to 53/128. The comparison makes coverage and answer accuracy useful as separate measurements.
 
-In the matched comparisons, all arms use the same Qwen3-8B BF16 inference, greedy decoding with thinking disabled, seed 42, batches of up to~16, and ten distinct original messages. The answer and separate judge calls use the official prompts with caps of 512 and 256 generated tokens, respectively. The reference answer enters only the judge call. The official parser awards credit for a positive verdict, and we retain every question in its denominator. Results are pooled across domains and paired by question.
-
+\subsection{Matched accuracy}
 \begin{table}[htbp]
   \centering
   \caption{Matched accuracy for the frozen method and both baselines. Scope is the frozen Scope + topic selector. Counts are correct over the number of questions of that type.}
@@ -161,11 +167,13 @@ In the matched comparisons, all arms use the same Qwen3-8B BF16 inference, greed
   \end{tabular*}
 \end{table}
 
-\subsection{Accuracy and resource cost}
-On analysis, the frozen method gains eight correct answers over BM25 and 18 over Dense (Table~\ref{tab:matched}). Relative to BM25 it has \AnalysisBMGains, with \AnalysisChanges{} evidence sets changed. Relative to Dense it has \AnalysisDenseGains. The improvements over BM25 are concentrated in term ambiguity and user-implicit questions, which account for seven of the eight net gains.
+On analysis, Scope + topic gains eight correct answers over BM25 and 18 over Dense. It changes \AnalysisChanges{} BM25 evidence sets and records \AnalysisBMGains{} against BM25 and \AnalysisDenseGains{} against Dense. Term ambiguity and user-implicit questions account for seven of the eight net gains over BM25.
 
-On the formal test the frozen method has \TestBMGains{} versus BM25 and \TestDenseGains{} versus Dense. It changes \TestChanges{} BM25 evidence sets. The earlier scope-query policy was tested again after the primary test results were available and scored \PosthocResult. Its one gain over the frozen method is Finance \texttt{user\_implicit\_7}. This post-hoc result remains separate from the preselected comparison.
+BM25 leads the formal test. Scope + topic changes \TestChanges{} BM25 evidence sets and records \TestBMGains{} against BM25 and \TestDenseGains{} against Dense. Both losses relative to BM25 occur in Finance. A post-hoc run of the earlier scope-query policy scores \PosthocResult, recovering Finance \texttt{user\_implicit\_7}.
 
+\clearpage
+\section{Efficiency and evidence coverage}
+\subsection{Resource measurements and design choices}
 \begin{table}[htbp]
   \centering
   \caption{Resource cost on NVIDIA RTX A6000. Retrieval and input lengths are question-weighted means. Peak is allocated GPU memory in GiB.}
@@ -180,11 +188,14 @@ On the formal test the frozen method has \TestBMGains{} versus BM25 and \TestDen
   \end{tabular*}
 \end{table}
 
-Online retrieval includes ranking, candidate preparation and E5 query encoding where applicable. It excludes model and index setup and QA. Input tokens count each complete prompt without padding. Peak memory is the larger of two independent domain runs per method, measured with PyTorch from setup to completion. Dense and the frozen method reuse verified E5 corpus embeddings. Each arm computes its own query representations, answers and judgments. On analysis, the frozen method adds approximately 107\,ms of retrieval time over BM25. Mean answer prompt lengths differ by three tokens and peak allocated memory by 0.41\,GiB. The test incurs a similar latency overhead and yields fewer correct answers.
+We measure online ranking, candidate preparation and applicable E5 query encoding per question. Model loading, index preparation and QA are timed separately from retrieval. Input tokens include the full prompts and exclude padding. Peak GPU memory is the larger of two independent domain runs, measured with PyTorch from setup to completion.
 
-\section{Evidence audit and discussion}
-\subsection{Retrieval diagnostics}
-Table~\ref{tab:audit} reports scope agreement, evidence presence and judged accuracy. The speaker-match count rises from 103 to 125 of 270 slots relative to BM25. For the seven single-group questions, more selected messages match than with BM25, while Dense has the most matching slots. The frozen method retrieves at least one in-group message for all seven questions. For verified support we count a hit when any annotated original message is present. The change from 7/10 to 8/10 estimates coverage within this ten-question diagnostic subset.
+Two choices control the cost. First, Dense and Scope + topic reuse verified E5 passage embeddings, so both can compare a new query with stored vectors. Each arm encodes its own queries and generates fresh answers and verdicts. Second, BM25's ten messages provide a fixed context budget. The topic pass is conditional on a scope match, and any accepted additions replace existing messages within a single QA input.
+
+Against BM25, Scope + topic trades about 107\,ms more retrieval per analysis question for eight additional correct answers. Ranking and preparation account for about 94\,ms of that difference and E5 query encoding for about 13\,ms. The mean answer input is three tokens shorter and peak allocated memory rises by 0.41\,GiB. On the formal test, the same policy adds about 101\,ms of retrieval while yielding two fewer correct answers.
+
+\subsection{Evidence in the top ten}
+Scope + topic places 125 messages from the identified speaker across 270 slots, up from 103 with BM25. On the seven single-group questions, Dense has the most matching slots, while Scope + topic retrieves at least one in-group message for each question. We count a support hit when any manually verified supporting message enters the top ten. In the ten-question audit, BM25 hits seven and both other arms hit eight (Table~\ref{tab:audit}).
 
 \begin{table}[htbp]
   \centering
@@ -201,20 +212,23 @@ Table~\ref{tab:audit} reports scope agreement, evidence presence and judged accu
 \end{table}
 
 \clearpage
-\subsection{Representative trajectories}
-We reviewed 23 analysis cases, including all 16 judgment flips relative to BM25. Message ranks, answers and verdicts are in the archive.
+\section{Representative trajectories}
+We reviewed 23 analysis cases, including all 16 judgment flips relative to BM25. The traces link question, message ranks, answer and verdict.
 
-\textbf{Retrieved evidence recovered an answer.}
-For Technology \texttt{multi\_hop\_29}, the selector removes a NotificationAgent status message (\texttt{Msg\_24579}) from a same-named phase and adds \texttt{Msg\_5831} at rank~10. The frozen method follows CodeReviewAgent's recommendation to separate platform scope and have QA report its five-state matrix on its own. Both baselines miss the requested procedure.
+\textbf{A replacement recovers the requested procedure.}
+For Technology \texttt{multi\_hop\_29}, the selector replaces a NotificationAgent progress update (\texttt{Msg\_24579}) with CodeReviewAgent's \texttt{Msg\_5831} at rank~10. The answer now separates platform scope and gives QA its own five-state execution matrix. Both baselines miss those actions.
 
-\textbf{A wrong-phase statement remained.}
-The Technology question \texttt{user\_implicit\_16} asks about Pipeline Architecture Design, where UX changes are still under discussion. The answer echoes \texttt{Msg\_26706} at rank~7, which says UX is frozen in Observability Stack Design. In Finance \texttt{abstention\_4}, two source messages support the answer naming Compliance while the reference marks the answer unavailable. Two other analysis flips versus BM25 share identical ordered evidence, showing downstream variation with fixed retrieval.
+\textbf{A same-channel message carries the wrong phase.}
+Technology \texttt{user\_implicit\_16} asks about UX changes in Pipeline Architecture Design. The model answers that UX is frozen, echoing the retained rank-7 \texttt{Msg\_26706} from Observability Stack Design. The two added in-scope messages leave that competing statement in context.
 
-\textbf{Correct evidence survived a formal test loss.}
-For Finance \texttt{user\_implicit\_7}, \texttt{Msg\_18259} stays at rank~2 and specifies the moving control-mapping revision. The selector adds \texttt{Msg\_5077} from the same speaker about a separate concern. Both baselines identify the revision. The frozen method answers cross-team alignment. In Finance \texttt{term\_ambiguity\_12}, direct approval evidence remains and the answer adds an unrequested publication duty.
+\textbf{Two formal test losses retain direct evidence.}
+For Finance \texttt{user\_implicit\_7}, \texttt{Msg\_18259} stays at rank~2 and names the ongoing control-mapping revision. Scope + topic adds a same-speaker message about regulatory exceptions and answers cross-team alignment. Both baselines name the revision. In \texttt{term\_ambiguity\_12}, the model correctly names approval dating and adds a publication duty outside the question.
+
+\textbf{The verdict also matters.}
+Two analysis flips relative to BM25 have identical ordered evidence. In Finance \texttt{abstention\_4}, the judge follows a reference that marks the answer unavailable, while the source messages support Compliance as the owner.
 
 \section{Conclusion}
-Scope and topic improved analysis accuracy under the ten-message budget, while the formal test favored BM25. Each test answer changes accuracy by 2.33 percentage points. An earlier quarantined scope-query run used the same test questions. The two synthetic domains, incomplete support annotations and single-reviewer diagnosis limit the evidence. Larger, fresh question sets could test both scope detection and whether the model uses answer-bearing messages.
+Scope-and-topic selection recovers useful evidence at a fixed budget, especially for ambiguous terms and speaker-dependent questions in analysis. BM25 leads the formal test. The failures show that the answering model also has to choose the right fact from competing messages already in context. One verdict moves formal test accuracy by 2.33 percentage points. An earlier archived scope-query run used the same formal questions.
 
 The \href{https://github.com/1078958340/GroupMemBench-Project12}{project repository} contains the code snapshot, splits, scoring configuration, results and reviews. From its root, replay a trajectory with \texttt{python -B -m part4.demo --case Technology multi\_hop\_29}.
 

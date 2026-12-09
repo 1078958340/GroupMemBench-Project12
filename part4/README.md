@@ -2,23 +2,23 @@
 
 | Deliverable | Contents |
 | --- | --- |
-| [Research report](output/pdf/Project12_Report.pdf) | Six-page paper in the AIAA 4051 NeurIPS-style template, with baseline reproduction, failure taxonomy, method, experiments, resource costs and limitations |
-| [Print poster](output/pdf/Project12_Poster.pdf) | 54 × 82 cm portrait poster with the method, matched accuracies, ablations, two reviewed cases and resource costs |
+| [Research report](output/pdf/Project12_Report.pdf) | Six-page paper in the AIAA 4051 NeurIPS-style template, with message-level error analysis, method, matched results, efficiency choices and case review |
+| [Print poster](output/pdf/Project12_Poster.pdf) | 116 × 86 cm landscape poster with a retrieval diagram, failure-count chart, development dot plot, matched accuracy bars, two case trajectories and resource costs |
 | [Recorded trajectories](TRAJECTORIES.md) | Ten ranks per method, original message excerpts, model answers and judge outputs for analysis and formal test examples |
 | [Report source](report_source.tex), [poster source](poster.py) and [builder](build_documents.py) | Editable paper and poster, with tables and plots generated from the archived records |
 
-The poster PDF is the finished print size. Print it at 100% scale and trim the sheet to 54 × 82 cm if needed. It fits both classroom boards. The 56 × 86 cm board leaves 2 cm of total width and 4 cm of total height for positioning.
+Print the poster at 100% scale and trim the sheet to 116 × 86 cm if needed. Centering it on the 120 × 90 cm classroom board leaves 2 cm on each edge.
 
 ## Ten-minute poster presentation
 
 | Time | What to cover |
 | --- | --- |
 | 0–1 min | Use the two same-named phases to explain why content matches can retrieve the wrong memory. State the research question and the ten-message budget. |
-| 1–3 min | Introduce GroupMemBench, BM25 and Dense E5. Explain how the baseline review motivated explicit speaker, group and phase matching. |
-| 3–5 min | Point to ranks 1–5 and the tail on the poster. Explain scope scoring, the focal topic check and the metadata fallback. |
-| 5–7 min | Read the accuracy chart from analysis to formal test. Explain the development ablations and the additional retrieval cost at a similar answer-input length. |
-| 7–9 min | Trace the rank-10 recovery and the rank-2 failure. Point out where the supporting message ranked and how the model used it. |
-| 9–10 min | Summarize the mixed result and explain how to open the archived evidence, answers and judgments. |
+| 1–3 min | Introduce GroupMemBench, BM25 and Dense E5. Point to the error chart and the reply example that motivated speaker-aware selection. |
+| 3–5 min | Use the rank diagram and the three-step flow to explain the anchors, scope score, focal topic check and fallback. Point out 52 and 57 on the development plot. |
+| 5–7 min | Read the matched bars from analysis to formal test. Open the evidence table to explain the support subset and the cost table to explain the retrieval trade-off. |
+| 7–9 min | Ask the audience which message they would put at rank 10. Open the first replay and reveal the original answer. Then trace the failure with support still at rank 2. |
+| 9–10 min | Summarize the paired outcomes and take questions. Use the archived ranks and judgments to answer a question about an individual result. |
 
 ## Demo
 

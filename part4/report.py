@@ -72,8 +72,10 @@ def paper_data(analysis, test, dev, failures, audit, support):
         "MatchedRows": accuracy_rows(analysis, test)
         + [r"\midrule", row("Overall", *(score(x) for x in (*analysis_overall, *test_overall))),
            row("Accuracy", *(accuracy(x) for x in (*analysis_overall, *test_overall)))],
-        "AnalysisResult": ", ".join(f"{label} {score(x)}" for label, x in zip(METHOD_LABELS, analysis_overall)),
-        "TestResult": ", ".join(f"{label} {score(x)}" for label, x in zip(METHOD_LABELS, test_overall)),
+        "AnalysisResult": (f"{score(analysis_overall[2])} for Scope + topic, "
+                           f"{score(analysis_overall[0])} for BM25 and {score(analysis_overall[1])} for Dense E5"),
+        "TestResult": (f"{score(test_overall[0])} for BM25, "
+                       f"{score(test_overall[1])} for Dense E5 and {score(test_overall[2])} for Scope + topic"),
         "AnalysisBMGains": analysis_bm25,
         "AnalysisDenseGains": analysis_dense,
         "AnalysisChanges": analysis_changes,
