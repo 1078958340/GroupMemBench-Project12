@@ -3,18 +3,18 @@
 | Deliverable | Contents |
 | --- | --- |
 | [Research report](output/pdf/Project12_Report.pdf) | Six-page paper in the AIAA 4051 NeurIPS-style template, with message-level error analysis, method, matched results, efficiency choices and case review |
-| [Print poster](output/pdf/Project12_Poster.pdf) | 116 × 86 cm landscape poster with a retrieval diagram, failure-count chart, development dot plot, matched accuracy bars, two case trajectories and resource costs |
+| [Print poster](output/pdf/Project12_Poster.pdf) | 56 × 86 cm portrait poster organized into project overview, retrieval method, experimental results, and evidence and cost |
 | [Recorded trajectories](TRAJECTORIES.md) | Ten ranks per method, original message excerpts, model answers and judge outputs for analysis and formal test examples |
 | [Report source](report_source.tex), [poster source](poster.py) and [builder](build_documents.py) | Editable paper and poster, with tables and plots generated from the archived records |
 
-Print the poster at 100% scale and trim the sheet to 116 × 86 cm if needed. Centering it on the 120 × 90 cm classroom board leaves 2 cm on each edge.
+Print the poster at 100% scale and trim to the 56 × 86 cm portrait page size for the smaller classroom board.
 
 ## Ten-minute poster presentation
 
 | Time | What to cover |
 | --- | --- |
 | 0–1 min | Use the two same-named phases to explain why content matches can retrieve the wrong memory. State the research question and the ten-message budget. |
-| 1–3 min | Introduce GroupMemBench, BM25 and Dense E5. Point to the error chart and the reply example that motivated speaker-aware selection. |
+| 1–3 min | Use the project overview to introduce GroupMemBench and the three splits. Point to the baseline error chart and the reply example that motivated speaker-aware selection. |
 | 3–5 min | Use the rank diagram and the three-step flow to explain the anchors, scope score, focal topic check and fallback. Point out 52 and 57 on the development plot. |
 | 5–7 min | Read the matched bars from analysis to formal test. Open the evidence table to explain the support subset and the cost table to explain the retrieval trade-off. |
 | 7–9 min | Ask the audience which message they would put at rank 10. Open the first replay and reveal the original answer. Then trace the failure with support still at rank 2. |

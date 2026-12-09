@@ -1,4 +1,4 @@
-"""Draw the large-board poster with vector figures from the run archives."""
+"""Draw the portrait poster with vector figures from the run archives."""
 
 import re
 from pathlib import Path
@@ -18,7 +18,7 @@ from .records import (
     ANALYSIS, AUTHORS, METHOD_LABELS, METHODS, REPOSITORY, TEST, TITLE, VARIANTS, resources, score,
 )
 
-POSTER_SIZE = (1160 * mm, 860 * mm)
+POSTER_SIZE = (560 * mm, 860 * mm)
 SANS, BOLD = "PosterSans", "PosterSans-Bold"
 INK = colors.HexColor("#152B3D")
 SECONDARY = colors.HexColor("#42566C")
@@ -41,9 +41,9 @@ def register_type():
     pdfmetrics.registerFontFamily(SANS, normal=SANS, bold=BOLD)
 
 
-BODY = ParagraphStyle("Body", fontName=SANS, fontSize=31, leading=44, textColor=INK, spaceAfter=23)
-NOTE = ParagraphStyle("Note", fontName=SANS, fontSize=27, leading=39, textColor=SECONDARY, spaceAfter=20)
-CELL = ParagraphStyle("Cell", fontName=SANS, fontSize=26, leading=35, textColor=INK)
+BODY = ParagraphStyle("Body", fontName=SANS, fontSize=24, leading=32, textColor=INK, spaceAfter=13)
+NOTE = ParagraphStyle("Note", fontName=SANS, fontSize=21, leading=28, textColor=SECONDARY, spaceAfter=12)
+CELL = ParagraphStyle("Cell", fontName=SANS, fontSize=20, leading=26, textColor=INK)
 
 
 def paragraph(value, style=BODY):
@@ -51,30 +51,38 @@ def paragraph(value, style=BODY):
     return Paragraph(marked, style)
 
 
-def label(panel, value, x, y, *, size=28, color=INK, bold=False, anchor="start"):
+def label(panel, value, x, y, *, size=20, color=INK, bold=False, anchor="start"):
     panel.add(String(x, y, str(value), fontName=BOLD if bold else SANS, fontSize=size,
                      fillColor=color, textAnchor=anchor))
 
 
 def section(width, title, color):
-    panel = Drawing(width, 81)
-    panel.add(Polygon([0, 22, width - 30, 22, width, 81, 0, 81], fillColor=color, strokeColor=None))
-    label(panel, title, 20, 40, size=34, color=WHITE, bold=True)
+    panel = Drawing(width, 56)
+    panel.add(Polygon([0, 13, width - 23, 13, width, 56, 0, 56], fillColor=color, strokeColor=None))
+    label(panel, title, 13, 25, size=25, color=WHITE, bold=True)
+    return panel
+
+
+def subsection(width, title, color):
+    panel = Drawing(width, 35)
+    panel.add(Rect(0, 7, width, 28, fillColor=LIGHT, strokeColor=None))
+    panel.add(Rect(0, 7, 4, 28, fillColor=color, strokeColor=None))
+    label(panel, title, 12, 14, size=19, color=color, bold=True)
     return panel
 
 
 def table(widths, headings, rows):
     cells = [[paragraph(f"**{value}**", CELL) for value in headings]]
     cells += [[paragraph(str(value), CELL) for value in row] for row in rows]
-    result = Table(cells, colWidths=widths, hAlign="LEFT", spaceAfter=19)
+    result = Table(cells, colWidths=widths, hAlign="LEFT", spaceAfter=12)
     result.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, 0), LIGHT),
         ("ROWBACKGROUNDS", (0, 1), (-1, -1), [WHITE, LIGHT]),
         ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-        ("TOPPADDING", (0, 0), (-1, -1), 9),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 9),
-        ("LEFTPADDING", (0, 0), (-1, -1), 15),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 10),
+        ("TOPPADDING", (0, 0), (-1, -1), 4),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+        ("LEFTPADDING", (0, 0), (-1, -1), 9),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 7),
         ("LINEBELOW", (0, 0), (-1, 0), 1.4, GRID),
         ("LINEBELOW", (0, -1), (-1, -1), 1.4, GRID),
     ]))
@@ -82,18 +90,19 @@ def table(widths, headings, rows):
 
 
 def split_cards(width, dev, analysis, test):
-    panel = Drawing(width, 120)
-    card_width = (width - 30) / 3
+    panel = Drawing(width, 79)
+    gap = 11
+    card_width = (width - 2 * gap) / 3
     for index, (split, total) in enumerate((("Development", dev), ("Analysis", analysis), ("Formal test", test))):
-        x = index * (card_width + 15)
-        panel.add(Rect(x, 18, card_width, 102, fillColor=LIGHT, strokeColor=None))
-        label(panel, total, x + 18, 65, size=39, color=BLUE, bold=True)
-        label(panel, f"{split} questions", x + 18, 34, size=23, color=SECONDARY)
+        x = index * (card_width + gap)
+        panel.add(Rect(x, 11, card_width, 68, fillColor=LIGHT, strokeColor=None))
+        label(panel, total, x + 11, 44, size=28, color=BLUE, bold=True)
+        label(panel, split, x + 11, 22, size=17, color=SECONDARY)
     return panel
 
 
 def failure_bars(width, failures):
-    panel = Drawing(width, 384)
+    panel = Drawing(width, 234)
     rows = (
         ("N", "Answerable task left unanswered"),
         ("X", "Wrong fact or condition"),
@@ -104,112 +113,112 @@ def failure_bars(width, failures):
         ("F", "Incomplete or wrong format"),
     )
     origin = width * 0.49
-    scale = (width - origin - 93) / 140
+    scale = (width - origin - 51) / 140
     for tick in (0, 40, 80, 120):
         x = origin + tick * scale
-        panel.add(Line(x, 43, x, 367, strokeColor=GRID, strokeWidth=1.2))
-        label(panel, tick, x, 17, size=22, color=SECONDARY, anchor="middle")
+        panel.add(Line(x, 26, x, 225, strokeColor=GRID, strokeWidth=0.9))
+        label(panel, tick, x, 9, size=16, color=SECONDARY, anchor="middle")
     for index, (code, name) in enumerate(rows):
-        y = 339 - 45 * index
+        y = 201 - 27 * index
         count = failures[code]
         color = PLUM if code == "W" else SLATE
-        label(panel, name, 0, y + 3, size=25, color=color if code == "W" else INK, bold=code == "W")
-        panel.add(Rect(origin, y - 3, count * scale, 28, fillColor=color, strokeColor=None))
-        label(panel, count, origin + count * scale + 11, y, size=23, color=color, bold=True)
-    label(panel, "Failed answers", 0, 17, size=22, color=SECONDARY)
+        label(panel, name, 0, y + 1, size=18, color=PLUM if code == "W" else INK, bold=code == "W")
+        panel.add(Rect(origin, y - 3, count * scale, 19, fillColor=color, strokeColor=None))
+        label(panel, count, origin + count * scale + 8, y, size=17, color=PLUM if code == "W" else SECONDARY, bold=True)
+    label(panel, "Failed answers", 0, 9, size=16, color=SECONDARY)
     return panel
 
 
 def rank_diagram(width):
-    panel = Drawing(width, 125)
+    panel = Drawing(width, 87)
     slot = width / 10
-    label(panel, "Protect BM25 ranks 1-5", 0, 96, size=30, color=TEAL, bold=True)
-    label(panel, "Replace up to 3 tail items", width / 2 + 12, 96,
-          size=28, color=SECONDARY, bold=True)
+    label(panel, "Protect BM25 ranks 1-5", 0, 66, size=20, color=TEAL, bold=True)
+    label(panel, "Replace up to 3 tail items", width / 2 + 7, 66, size=20, color=SECONDARY, bold=True)
     for rank in range(1, 11):
         x = (rank - 1) * slot
         fill, number = (TEAL, WHITE) if rank <= 5 else (LIGHT, INK)
-        panel.add(Rect(x, 20, slot - 8, 53, fillColor=fill, strokeColor=None))
-        label(panel, rank, x + (slot - 8) / 2, 36, size=31, color=number, bold=True, anchor="middle")
+        panel.add(Rect(x, 12, slot - 5, 41, fillColor=fill, strokeColor=None))
+        label(panel, rank, x + (slot - 5) / 2, 25, size=21, color=number, bold=True, anchor="middle")
     return panel
 
 
 def arrow(panel, x, y, color):
-    panel.add(Line(x - 16, y, x + 13, y, strokeColor=color, strokeWidth=2.6))
-    panel.add(Polygon([x + 15, y, x + 4, y + 6, x + 4, y - 6], fillColor=color, strokeColor=None))
+    panel.add(Line(x - 11, y, x + 9, y, strokeColor=color, strokeWidth=1.8))
+    panel.add(Polygon([x + 10, y, x + 2, y + 4, x + 2, y - 4], fillColor=color, strokeColor=None))
 
 
 def method_flow(width):
-    panel = Drawing(width, 146)
-    gap = 42
+    panel = Drawing(width, 105)
+    gap = 29
     card_width = (width - 2 * gap) / 3
     cards = (
-        ("Match the scope", "Group, phase, speaker", "Highest matching score"),
+        ("Match the scope", "Group, phase, speaker", "Keep highest score"),
         ("Check the topic", "Focal BM25 top 64", "Fallback to scope"),
         ("Fill the tail", "Aim for 3 covered", "Rank and append"),
     )
     for index, (heading, first, second) in enumerate(cards):
         x = index * (card_width + gap)
-        panel.add(Rect(x, 21, card_width, 125, fillColor=WASH, strokeColor=None))
-        label(panel, heading, x + 14, 107, size=28, color=TEAL, bold=True)
-        label(panel, first, x + 14, 72, size=24)
-        label(panel, second, x + 14, 42, size=24)
+        panel.add(Rect(x, 12, card_width, 93, fillColor=WASH, strokeColor=None))
+        label(panel, heading, x + 9, 77, size=19, color=TEAL, bold=True)
+        label(panel, first, x + 9, 52, size=17)
+        label(panel, second, x + 9, 29, size=17)
         if index < len(cards) - 1:
-            arrow(panel, x + card_width + gap / 2, 83, TEAL)
+            arrow(panel, x + card_width + gap / 2, 61, TEAL)
     return panel
 
 
 def development_dots(width, dev):
-    panel = Drawing(width, 372)
+    panel = Drawing(width, 286)
     names = ("Earlier scope query", "Scope + topic", "Tail from selected ten",
              "Scope-first pool", "Direct-relation boost", "Fact deduplication")
     rows = [("bm25", "BM25"), ("dense", "Dense E5")]
     rows += [(method, name) for (method, _), name in zip(VARIANTS, names, strict=True)]
-    origin = width * 0.42
-    scale = (width - origin - 105) / 20
-    top, row_gap = 339, 39
+    origin = width * 0.43
+    scale = (width - origin - 46) / 20
+    top, row_gap = 259, 30
     frozen_row = next(index for index, (method, _) in enumerate(rows) if method == METHODS[-1])
-    panel.add(Rect(0, top - row_gap * frozen_row - 19, width, 38, fillColor=WASH, strokeColor=None))
+    panel.add(Rect(0, top - row_gap * frozen_row - 14, width, 28, fillColor=WASH, strokeColor=None))
     for tick in (40, 45, 50, 55, 60):
         x = origin + (tick - 40) * scale
-        panel.add(Line(x, 47, x, 357, strokeColor=GRID, strokeWidth=1.2))
-        label(panel, tick, x, 22, size=23, color=SECONDARY, anchor="middle")
+        panel.add(Line(x, 31, x, 272, strokeColor=GRID, strokeWidth=0.9))
+        label(panel, tick, x, 8, size=16, color=SECONDARY, anchor="middle")
     for index, (method, name) in enumerate(rows):
         y = top - row_gap * index
         correct = dev[method][0]
         frozen = method == METHODS[-1]
         color = TEAL if frozen else SLATE
         x = origin + (correct - 40) * scale
-        label(panel, name, 12, y - 8, size=26, color=TEAL if frozen else INK, bold=frozen)
-        panel.add(Circle(x, y, 11 if frozen else 8, fillColor=color, strokeColor=None))
-        label(panel, correct, x + 18, y - 8, size=25, color=color, bold=True)
+        label(panel, name, 8, y - 6, size=19, color=TEAL if frozen else INK, bold=frozen)
+        panel.add(Circle(x, y, 8 if frozen else 6, fillColor=color, strokeColor=None))
+        label(panel, correct, x + 12, y - 6, size=18, color=TEAL if frozen else SECONDARY, bold=True)
     return panel
 
 
 def matched_bars(width, analysis, test):
-    panel = Drawing(width, 455)
-    left, bottom, plot_height = 82, 63, 299
-    plot_width = width - left - 24
+    panel = Drawing(width, 307)
+    left, bottom, plot_height = 54, 37, 206
+    plot_width = width - left - 13
     group_width = plot_width / 2
+    bar_width = group_width * 0.235
     for index, (name, color) in enumerate(zip(METHOD_LABELS, METHOD_COLORS, strict=True)):
-        x = 83 + index * (width - 150) / 3
-        panel.add(Rect(x, 414, 23, 23, fillColor=color, strokeColor=None))
-        label(panel, name, x + 35, 413, size=27, bold=True)
+        x = left + index * plot_width / 3
+        panel.add(Rect(x, 276, 17, 17, fillColor=color, strokeColor=None))
+        label(panel, name, x + 25, 275, size=20, bold=True)
     for tick in (0, 10, 20, 30, 40):
         y = bottom + tick * plot_height / 40
-        panel.add(Line(left, y, left + plot_width, y, strokeColor=GRID, strokeWidth=1.3))
-        label(panel, f"{tick}%", left - 12, y - 7, size=23, color=SECONDARY, anchor="end")
+        panel.add(Line(left, y, left + plot_width, y, strokeColor=GRID, strokeWidth=0.9))
+        label(panel, f"{tick}%", left - 9, y - 6, size=17, color=SECONDARY, anchor="end")
     for index, (split, counts) in enumerate((("Analysis", analysis), ("Formal test", test))):
         center = left + (index + 0.5) * group_width
-        label(panel, f"{split}  (n={counts[0][1]})", center, 21, size=27, bold=True, anchor="middle")
+        label(panel, f"{split} (n={counts[0][1]})", center, 9, size=20, bold=True, anchor="middle")
         for offset, (item, color) in enumerate(zip(counts, METHOD_COLORS, strict=True), start=-1):
             correct, total = item
             rate = correct / total
             height = rate / 0.4 * plot_height
-            bar = center + offset * 114
-            panel.add(Rect(bar - 49, bottom, 98, height, fillColor=color, strokeColor=None))
-            label(panel, f"{rate:.1%}", bar, bottom + height + 11, size=25, bold=True, anchor="middle")
-            label(panel, score(item), bar, bottom + 21, size=22, color=WHITE, bold=True, anchor="middle")
+            bar = center + offset * (bar_width + 8)
+            panel.add(Rect(bar - bar_width / 2, bottom, bar_width, height, fillColor=color, strokeColor=None))
+            label(panel, f"{rate:.1%}", bar, bottom + height + 7, size=19, bold=True, anchor="middle")
+            label(panel, score(item), bar, bottom + 14, size=16, color=WHITE, bold=True, anchor="middle")
     return panel
 
 
@@ -217,14 +226,14 @@ def evidence_table(width, audit, support):
     speaker, group = audit["speaker"], audit["group"]
     return table(
         (width * 0.49, width * 0.17, width * 0.17, width * 0.17),
-        ("Analysis subset and measure", "BM25", "Dense", "Scope"),
+        ("Analysis diagnostic", "BM25", "Dense", "Scope"),
         [
             ("Support hits (10 questions)", *(score(item) for item in support)),
             ("Speaker-match slots (27 q.)",
              *(score((speaker["methods"][method]["matching_slots"], speaker["slots"])) for method in METHODS)),
             ("Group-match slots (7 q.)",
              *(score((group["methods"][method]["matching_slots"], group["slots"])) for method in METHODS)),
-            ("At least one group match (7 q.)",
+            ("Any group match (7 q.)",
              *(score((group["methods"][method]["questions_with_a_match"], group["questions"]))
                for method in METHODS)),
         ],
@@ -232,17 +241,17 @@ def evidence_table(width, audit, support):
 
 
 def case_ranks(width, left, right, accent, background):
-    panel = Drawing(width, 150)
-    gap = 56
+    panel = Drawing(width, 114)
+    gap = 38
     card_width = (width - gap) / 2
     for index, (position, message, context) in enumerate((left, right)):
         x = index * (card_width + gap)
         color = accent if index else SECONDARY
-        panel.add(Rect(x, 18, card_width, 132, fillColor=background if index else LIGHT, strokeColor=None))
-        label(panel, position, x + 17, 115, size=26, color=color, bold=True)
-        label(panel, message, x + 17, 76, size=33, color=INK, bold=True)
-        label(panel, context, x + 17, 39, size=24, color=SECONDARY)
-    arrow(panel, width / 2, 84, accent)
+        panel.add(Rect(x, 11, card_width, 103, fillColor=background if index else LIGHT, strokeColor=None))
+        label(panel, position, x + 11, 88, size=19, color=color, bold=True)
+        label(panel, message, x + 11, 56, size=25, color=INK, bold=True)
+        label(panel, context, x + 11, 28, size=17, color=SECONDARY)
+    arrow(panel, width / 2, 63, accent)
     return panel
 
 
@@ -268,34 +277,48 @@ def draw_column(document, x, bottom, top, width, items, name):
         raise ValueError(f"Poster content overflows {name}: {description}")
 
 
+def draw_band(document, x, bottom, top, width, col, title, color, left, right):
+    document.setFillColor(WHITE)
+    document.setStrokeColor(GRID)
+    document.setLineWidth(1)
+    document.rect(x, bottom, width, top - bottom, fill=1, stroke=1)
+    heading = section(width, title, color)
+    heading.drawOn(document, x, top - heading.height)
+    content_top = top - heading.height
+    document.line(x + width / 2, bottom + 12, x + width / 2, content_top)
+    draw_column(document, x + 13, bottom + 12, content_top, col, left, f"{title} left")
+    draw_column(document, x + width - col - 13, bottom + 12, content_top, col, right, f"{title} right")
+
+
 def render_poster(path, analysis, test, dev, failures, audit, support):
     register_type()
     w, h = POSTER_SIZE
-    margin, gap = 63, 50
+    margin, column_gap = 50, 35
     available = w - 2 * margin
-    col = (available - 2 * gap) / 3
+    col = (available - 26 - column_gap) / 2
     document = canvas.Canvas(str(path), pagesize=POSTER_SIZE, initialFontName=SANS, pageCompression=1)
     document.setTitle(f"{TITLE} for Multi-Party Conversations")
     document.setAuthor(AUTHORS)
 
     document.setFillColor(INK)
-    document.rect(margin, h - 269, available, 210, fill=1, stroke=0)
+    document.rect(margin, h - 285, available, 235, fill=1, stroke=0)
     document.setFillColor(colors.HexColor("#B2DDD3"))
-    document.setFont(BOLD, 27)
-    document.drawString(margin + 38, h - 108, "AIAA 4051   /   NATURAL LANGUAGE PROCESSING   /   PROJECT 12")
+    document.setFont(BOLD, 22)
+    document.drawString(margin + 27, h - 91, "AIAA 4051   /   NATURAL LANGUAGE PROCESSING   /   PROJECT 12")
     document.setFillColor(WHITE)
-    document.setFont(BOLD, 84)
-    document.drawString(margin + 33, h - 195, TITLE)
-    document.setFont(SANS, 34)
-    document.drawString(margin + 39, h - 242, "Evidence selection for multi-party conversations")
-    document.setFont(BOLD, 32)
-    document.drawRightString(w - margin - 38, h - 242, AUTHORS)
+    document.setFont(BOLD, 61)
+    document.drawString(margin + 23, h - 152, "Speaker- and Group-Aware")
+    document.drawString(margin + 23, h - 215, "Memory Retrieval")
+    document.setFont(SANS, 26)
+    document.drawString(margin + 27, h - 257, "Evidence selection for multi-party conversations")
+    document.setFont(BOLD, 24)
+    document.drawRightString(w - margin - 27, h - 257, AUTHORS)
     document.setFillColor(WASH)
-    document.rect(margin, h - 355, available, 62, fill=1, stroke=0)
+    document.rect(margin, h - 358, available, 53, fill=1, stroke=0)
     document.setFillColor(TEAL)
-    document.setFont(BOLD, 32)
-    document.drawString(margin + 22, h - 335,
-                        "Scope cues improved accuracy on 256 analysis questions. BM25 led on the 43-question formal test.")
+    document.setFont(BOLD, 26)
+    document.drawString(margin + 16, h - 340,
+                        "Scope cues improved analysis accuracy. BM25 led the formal test.")
 
     analysis_total, test_total = analysis["overall"][0][1], test["overall"][0][1]
     term_gain = analysis["term_ambiguity"][-1][0] - analysis["term_ambiguity"][0][0]
@@ -303,95 +326,93 @@ def render_poster(path, analysis, test, dev, failures, audit, support):
     net_gain = analysis["overall"][-1][0] - analysis["overall"][0][0]
     reviewed = sum(failures.values())
     failed = reviewed - failures["C"]
-    main = (
-        [
-            section(col, "Abstract & Contributions", PLUM),
-            paragraph("Teams reuse phase names across projects. We use scope and topic to find supporting evidence "
-                      "within a ten-message budget."),
-            paragraph(f"**Contributions.** We reproduce BM25 and Dense E5, review {reviewed} answers, and compare "
-                      "retrieved evidence, answer accuracy and cost.", NOTE),
-            section(col, "Benchmark and baselines", PLUM),
-            paragraph("**GroupMemBench** · 60,000 messages in Finance and Technology", NOTE),
-            split_cards(col, dev[METHODS[-1]][1], analysis_total, test_total),
-            paragraph("Six question types. **BM25** ranks by words. **Dense E5** ranks by meaning. Both attach speaker, "
-                      "channel and phase after ranking.", NOTE),
-            section(col, "What the baselines missed", PLUM),
-            paragraph(f"Of {reviewed} reviewed baseline answers, {failed} failed. **{failures['W']} involved "
-                      "the wrong speaker, group or scope.**"),
-            failure_bars(col, failures),
-            paragraph("Dense put User_7's reply first and missed User_9's list (Msg_224). BM25 ranked the list first. "
-                      "We keep exact matches and use scope to fill gaps.", NOTE),
-        ],
-        [
-            section(col, "Scope + topic retrieval", TEAL),
-            paragraph("Begin with ten BM25 messages. Use metadata during selection and send ten original messages "
-                      "to the shared answer model."),
-            rank_diagram(col),
-            method_flow(col),
-            paragraph("**Scope score** = 0.24 × group + 0.23 × phase + 0.17 × speaker. "
-                      "A phase and speaker match scores 0.40. A phase match alone scores 0.23.", NOTE),
-            paragraph("**With a focal query,** score additions with 65% BM25/E5 rank fusion, 35% focal rank "
-                      "and the scope score.", NOTE),
-            section(col, "Development and ablations", TEAL),
-            paragraph("Correct answers out of 128 development questions. The last four dots each change one component.", NOTE),
-            development_dots(col, dev),
-            paragraph("The earlier scope query moves from 52 to 57 correct with topic screening and a larger tail budget.", NOTE),
-        ],
-        [
-            section(col, "Matched evaluation", BLUE),
-            paragraph("All arms use the same Qwen3-8B answer and judge settings and ten original messages per question."),
-            matched_bars(col, analysis["overall"], test["overall"]),
-            paragraph(f"Term ambiguity (+{term_gain}) and user-implicit (+{speaker_gain}) account for "
-                      f"{term_gain + speaker_gain} of the {net_gain} additional analysis answers over BM25.", NOTE),
-            section(col, "Which evidence was retrieved?", BLUE),
-            evidence_table(col, audit, support),
-            paragraph("A support hit means an annotated message appears in the top ten. The ten annotated questions "
-                      "track answer-bearing evidence alongside the broader metadata matches.", NOTE),
-        ],
+    abstract = [
+        subsection(col, "Abstract & Contributions", PLUM),
+        paragraph("Groups reuse phase names. We use scope and topic to select evidence within a ten-message budget."),
+        paragraph(f"**Contributions.** We replicate BM25 and Dense E5, audit {reviewed} answers, and measure "
+                  "evidence, accuracy and cost.", NOTE),
+    ]
+    setup = [
+        subsection(col, "Benchmark and evaluation setup", PLUM),
+        paragraph("**GroupMemBench** · 60,000 messages in Finance and Technology", NOTE),
+        split_cards(col, dev[METHODS[-1]][1], analysis_total, test_total),
+        paragraph("Six question types. Shared Qwen3-8B QA and judge. The reference is used for scoring.", NOTE),
+    ]
+    selection = [
+        subsection(col, "Scope + topic selection", TEAL),
+        rank_diagram(col),
+        method_flow(col),
+        paragraph("**Scope score** = 0.24 × group + 0.23 × phase + 0.17 × speaker. With a focal query, "
+                  "blend BM25/E5 rank fusion (65%) and focal rank (35%), then add scope.", NOTE),
+        paragraph("**Why this helps.** Keep the strongest lexical hits. Use the focal topic to distinguish tasks "
+                  "within a shared phase.", NOTE),
+    ]
+    development = [
+        subsection(col, "Development and ablations", TEAL),
+        paragraph("Correct out of 128. Last four rows change one component each.", NOTE),
+        development_dots(col, dev),
+        paragraph("Topic screening and extra tail slots raised **52 to 57**.", NOTE),
+    ]
+    errors = [
+        subsection(col, "Baseline error audit", BLUE),
+        paragraph(f"**{failures['W']} of {failed}** baseline errors involved the wrong speaker, group or scope.", NOTE),
+        failure_bars(col, failures),
+        paragraph("Dense put User_7's reply first and missed User_9's list. BM25 ranked the list (**Msg_224**) first.", NOTE),
+    ]
+    accuracy = [
+        subsection(col, "Matched accuracy", BLUE),
+        matched_bars(col, analysis["overall"], test["overall"]),
+        paragraph(f"Term ambiguity (+{term_gain}) and user-implicit (+{speaker_gain}) give "
+                  f"{term_gain + speaker_gain} of {net_gain} net analysis gains over BM25.", NOTE),
+    ]
+    evidence_and_cost = [
+        subsection(col, "Evidence in the top ten", BLUE),
+        evidence_table(col, audit, support),
+        paragraph("A support hit means at least one verified supporting message in the top ten.", NOTE),
+        subsection(col, "Computational cost", BLUE),
+        cost_table(col),
+        paragraph("Compared with BM25, Scope + topic gained **8** answers at **+107 ms** of retrieval per analysis "
+                  "question. On test it lost **2** at **+101 ms** per question. Dense E5 and Scope + topic reuse "
+                  "E5 passage vectors.", NOTE),
+    ]
+    cases = [
+        subsection(col, "A replacement recovers the answer", TEAL),
+        paragraph("**Technology analysis · wrong to correct**", NOTE),
+        case_ranks(col, ("BM25 rank 10", "Msg_24579", "NotificationAgent progress"),
+                   ("Scope + topic rank 10", "Msg_5831", "CodeReviewAgent instruction"), TEAL, WASH),
+        paragraph('“Keep platform scope separate, and have QA report the 5-state execution matrix on its own.”'),
+        paragraph("The replacement gives the model both requested actions. **Live replay.** Which message belongs "
+                  "at rank 10?", NOTE),
+        subsection(col, "The answer misses rank-2 evidence", PLUM),
+        paragraph("**Finance formal test · correct to wrong**", NOTE),
+        case_ranks(col, ("Rank 2 stays", "Msg_18259", "Actual blocker in both lists"),
+                   ("Scope + topic adds rank 10", "Msg_5077", "Same speaker, separate concern"), PLUM, ROSE),
+        paragraph('“the control-mapping revision is still moving”'),
+        paragraph("Both baselines name the revision. Scope + topic answers cross-team alignment, even with the "
+                  "correct evidence at rank 2.", NOTE),
+    ]
+    top, band_gap = h - 375, 15
+    bands = (
+        (278, "Project overview", PLUM, abstract, setup),
+        (468, "Retrieval method", TEAL, selection, development),
+        (468, "Experimental results", BLUE, errors, accuracy),
     )
-    lower = (
-        [
-            section(col, "A replacement recovers the answer", TEAL),
-            paragraph("**Technology analysis · wrong to correct**", NOTE),
-            case_ranks(col, ("BM25 rank 10", "Msg_24579", "NotificationAgent progress"),
-                       ("Scope + topic rank 10", "Msg_5831", "CodeReviewAgent instruction"), TEAL, WASH),
-            paragraph('“Keep platform scope separate, and have QA report the 5-state execution matrix on its own.”'),
-            paragraph("One replacement in a same-named phase gives the answer model both requested actions.", NOTE),
-            paragraph("**Live replay.** Which message would you put at rank 10?", NOTE),
-        ],
-        [
-            section(col, "The answer misses rank-2 evidence", PLUM),
-            paragraph("**Finance formal test · correct to wrong**", NOTE),
-            case_ranks(col, ("Rank 2 stays", "Msg_18259", "Actual blocker, in both lists"),
-                       ("Scope + topic adds rank 10", "Msg_5077", "Same speaker, separate concern"), PLUM, ROSE),
-            paragraph('“the control-mapping revision is still moving”'),
-            paragraph("Both baselines use the stated blocker. The scope-aware answer instead gives cross-team "
-                      "alignment. Even within one speaker and phase, several facts can compete.", NOTE),
-        ],
-        [
-            section(col, "Quality and computational cost", BLUE),
-            cost_table(col),
-            paragraph("Against BM25, Scope + topic gains **8** correct analysis answers at **+107 ms** per question. "
-                      "On the formal test it costs **+101 ms** and answers **2** fewer.", NOTE),
-            paragraph("Dense and Scope + topic reuse E5 passage vectors. Retrieval includes query encoding where applicable.", NOTE),
-        ],
-    )
-    main_bottom, lower_top = 738, 705
-    for index, (top_items, lower_items) in enumerate(zip(main, lower, strict=True)):
-        x = margin + index * (col + gap)
-        draw_column(document, x, main_bottom, h - 388, col, top_items, f"main column {index + 1}")
-        draw_column(document, x, 113, lower_top, col, lower_items, f"lower column {index + 1}")
+    for height, title, color, left, right in bands:
+        bottom = top - height
+        draw_band(document, margin, bottom, top, available, col, title, color, left, right)
+        top = bottom - band_gap
+    draw_band(document, margin, 92, top, available, col, "Evidence and cost", INK, evidence_and_cost, cases)
 
     document.setStrokeColor(GRID)
     document.setLineWidth(1.2)
-    document.line(margin, 85, w - margin, 85)
+    document.line(margin, 76, w - margin, 76)
     document.setFillColor(SECONDARY)
-    document.setFont(SANS, 23)
-    document.drawString(margin, 52,
+    document.setFont(SANS, 16)
+    document.drawString(margin, 48,
                         "GroupMemBench (Yang et al., 2026)  ·  E5 (Wang et al., 2022)  ·  Qwen3 (Yang et al., 2025)")
     href = REPOSITORY.removeprefix("https://")
-    document.setFont(BOLD, 23)
-    document.drawRightString(w - margin, 52, href)
-    link_start = w - margin - pdfmetrics.stringWidth(href, BOLD, 23)
-    document.linkURL(REPOSITORY, (link_start, 47, w - margin, 77), relative=0)
+    document.setFont(BOLD, 16)
+    document.drawRightString(w - margin, 48, href)
+    link_start = w - margin - pdfmetrics.stringWidth(href, BOLD, 16)
+    document.linkURL(REPOSITORY, (link_start, 45, w - margin, 68), relative=0)
     document.save()
